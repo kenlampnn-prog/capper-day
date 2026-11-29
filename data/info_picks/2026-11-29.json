@@ -1,0 +1,1068 @@
+{
+ "date": "2026-11-29",
+ "note": "Информационные прогнозы: не в купоне и не в банке. Грейдить на следующий день.",
+ "mhl": [
+  {
+   "league": "МХЛ",
+   "match": "Сахалинские Акулы — Алмаз",
+   "home": "Сахалинские Акулы",
+   "away": "Алмаз",
+   "date": "2026-11-29",
+   "kickoff_msk": "09:00",
+   "pick": "П2 (осн.)",
+   "odds": 1.9,
+   "odds_source": "Фонбет",
+   "source_url": "https://sport.vbr.ru/events/hockey/2026-11-29-saxalinskie-akuly-almaz/",
+   "reason": "Линия Фонбет в основное время: 3.05 / 4.40 / 1.90. Оценка — вероятность по рынку без маржи, ~49% при 52.6% в кэфе — справочно.",
+   "implied": 0.526,
+   "prob_est": 0.487,
+   "confidence_test": "fail: оценка ниже кэфа",
+   "coupon": false,
+   "result": "open",
+   "score": null,
+   "rule": "основное время",
+   "periods": [
+    {
+     "period": 1,
+     "pick": "П Алмаз",
+     "confidence": "низкая",
+     "odds": 2.45,
+     "odds_source": "Фонбет"
+    },
+    {
+     "period": 2,
+     "pick": "П Алмаз",
+     "confidence": "средняя",
+     "odds": 2.3,
+     "odds_source": "Фонбет"
+    },
+    {
+     "period": 3,
+     "pick": "П Алмаз",
+     "confidence": "средняя",
+     "odds": 2.3,
+     "odds_source": "Фонбет"
+    }
+   ]
+  },
+  {
+   "league": "МХЛ",
+   "match": "Омские Ястребы — Реактор",
+   "home": "Омские Ястребы",
+   "away": "Реактор",
+   "date": "2026-11-29",
+   "kickoff_msk": "10:00",
+   "pick": "П1 (осн.)",
+   "odds": 1.37,
+   "odds_source": "Фонбет",
+   "source_url": "https://sport.vbr.ru/events/hockey/2026-11-29-omskie-iastreby-reaktor/",
+   "reason": "Линия Фонбет в основное время: 1.37 / 5.60 / 5.90. Оценка — вероятность по рынку без маржи, ~68% при 73.0% в кэфе — справочно.",
+   "implied": 0.73,
+   "prob_est": 0.677,
+   "confidence_test": "fail: оценка ниже кэфа",
+   "coupon": false,
+   "result": "open",
+   "score": null,
+   "rule": "основное время",
+   "periods": [
+    {
+     "period": 1,
+     "pick": "П Омские Ястребы",
+     "confidence": "средняя",
+     "odds": 1.87,
+     "odds_source": "Фонбет"
+    },
+    {
+     "period": 2,
+     "pick": "П Омские Ястребы",
+     "confidence": "средняя",
+     "odds": 1.77,
+     "odds_source": "Фонбет"
+    },
+    {
+     "period": 3,
+     "pick": "П Омские Ястребы",
+     "confidence": "средняя",
+     "odds": 1.75,
+     "odds_source": "Фонбет"
+    }
+   ]
+  },
+  {
+   "league": "МХЛ",
+   "match": "Красноярские Рыси — Мамонты Югры",
+   "home": "Красноярские Рыси",
+   "away": "Мамонты Югры",
+   "date": "2026-11-29",
+   "kickoff_msk": "11:00",
+   "pick": "П2 (осн.)",
+   "odds": 1.7,
+   "odds_source": "Фонбет",
+   "source_url": "https://sport.vbr.ru/events/hockey/2026-11-29-krasnoiarskie-rysi-mamonty-iugry/",
+   "reason": "Линия Фонбет в основное время: 3.70 / 4.40 / 1.70. Оценка — вероятность по рынку без маржи, ~54% при 58.8% в кэфе — справочно.",
+   "implied": 0.588,
+   "prob_est": 0.542,
+   "confidence_test": "fail: оценка ниже кэфа",
+   "coupon": false,
+   "result": "open",
+   "score": null,
+   "rule": "основное время",
+   "periods": [
+    {
+     "period": 1,
+     "pick": "П Мамонты Югры",
+     "confidence": "средняя",
+     "odds": 2.3,
+     "odds_source": "Фонбет"
+    },
+    {
+     "period": 2,
+     "pick": "П Мамонты Югры",
+     "confidence": "средняя",
+     "odds": 2.15,
+     "odds_source": "Фонбет"
+    },
+    {
+     "period": 3,
+     "pick": "П Мамонты Югры",
+     "confidence": "средняя",
+     "odds": 2.15,
+     "odds_source": "Фонбет"
+    }
+   ]
+  }
+ ],
+ "mhl_periods_extra": [
+  {
+   "match": "Сибирские Снайперы — Спутник",
+   "home": "Сибирские Снайперы",
+   "away": "Спутник",
+   "kickoff_msk": "09:00",
+   "periods": [
+    {
+     "period": 1,
+     "pick": "П Сибирские Снайперы",
+     "confidence": "средняя",
+     "odds": 1.75,
+     "odds_source": "Фонбет"
+    },
+    {
+     "period": 2,
+     "pick": "П Сибирские Снайперы",
+     "confidence": "средняя",
+     "odds": 1.65,
+     "odds_source": "Фонбет"
+    },
+    {
+     "period": 3,
+     "pick": "П Сибирские Снайперы",
+     "confidence": "средняя",
+     "odds": 1.65,
+     "odds_source": "Фонбет"
+    }
+   ]
+  },
+  {
+   "match": "МХК Крылья Советов — МХК Спартак МАХ",
+   "home": "МХК Крылья Советов",
+   "away": "МХК Спартак МАХ",
+   "kickoff_msk": "13:00",
+   "periods": [
+    {
+     "period": 1,
+     "pick": "ничья",
+     "confidence": "низкая",
+     "odds": 2.7,
+     "odds_source": "Фонбет"
+    },
+    {
+     "period": 2,
+     "pick": "П МХК Спартак МАХ",
+     "confidence": "низкая",
+     "odds": 2.65,
+     "odds_source": "Фонбет"
+    },
+    {
+     "period": 3,
+     "pick": "П МХК Спартак МАХ",
+     "confidence": "низкая",
+     "odds": 2.65,
+     "odds_source": "Фонбет"
+    }
+   ]
+  },
+  {
+   "match": "МХК Спартак — Чайка",
+   "home": "МХК Спартак",
+   "away": "Чайка",
+   "kickoff_msk": "14:00",
+   "periods": [
+    {
+     "period": 1,
+     "pick": "ничья",
+     "confidence": "низкая",
+     "odds": 2.6,
+     "odds_source": "Фонбет"
+    },
+    {
+     "period": 2,
+     "pick": "П МХК Спартак",
+     "confidence": "низкая",
+     "odds": 2.5,
+     "odds_source": "Фонбет"
+    },
+    {
+     "period": 3,
+     "pick": "П МХК Спартак",
+     "confidence": "низкая",
+     "odds": 2.5,
+     "odds_source": "Фонбет"
+    }
+   ]
+  }
+ ],
+ "football_best": [
+  {
+   "league": "Серия A",
+   "match": "Удинезе — Фиорентина",
+   "home": "Удинезе",
+   "away": "Фиорентина",
+   "date": "2026-11-29",
+   "kickoff_msk": "14:30",
+   "pick": "П2",
+   "odds": 2.25,
+   "odds_source": "Фонбет",
+   "source_url": "https://sport.vbr.ru/events/football/2026-11-29-udineze-fiorentina/",
+   "reason": "Линия Фонбет: 3.15 / 3.55 / 2.25. Оценка — рынок без маржи, ~43% при 44.4% в кэфе. Polymarket: 43.5% (спред 0.01, объём ~$1712) — на 0.9 п.п. ниже кэфа, противоречия нет, но и перевеса нет.",
+   "implied": 0.444,
+   "prob_est": 0.426,
+   "confidence_test": "fail: оценка ниже кэфа",
+   "coupon": false,
+   "result": "open",
+   "score": null,
+   "rule": "исход матча (90 минут)",
+   "halves": [
+    {
+     "half": 1,
+     "pick": "ничья",
+     "confidence": "средняя",
+     "odds": 2.3,
+     "odds_source": "Фонбет"
+    },
+    {
+     "half": 2,
+     "pick": "П Фиорентина",
+     "confidence": "низкая",
+     "odds": 2.5,
+     "odds_source": "Фонбет"
+    }
+   ],
+   "polymarket": {
+    "slug": "sea-udi-fio-2026-11-29",
+    "prob": 0.435,
+    "spread": 0.01,
+    "volume": 1712,
+    "liquidity": 247477,
+    "gap_pp": -0.9,
+    "agree": false
+   }
+  },
+  {
+   "league": "Ла Лига",
+   "match": "Валенсия — Осасуна",
+   "home": "Валенсия",
+   "away": "Осасуна",
+   "date": "2026-11-29",
+   "kickoff_msk": "16:00",
+   "pick": "П1",
+   "odds": 2.18,
+   "odds_source": "Фонбет",
+   "source_url": "https://sport.vbr.ru/events/football/2026-11-29-valensiia-osasuna/",
+   "reason": "Линия Фонбет: 2.18 / 3.20 / 3.60. Оценка — рынок без маржи, ~44% при 45.9% в кэфе. Polymarket: 45.5% (спред 0.01, объём ~$10531) — на 0.4 п.п. ниже кэфа, противоречия нет, но и перевеса нет.",
+   "implied": 0.459,
+   "prob_est": 0.437,
+   "confidence_test": "fail: оценка ниже кэфа",
+   "coupon": false,
+   "result": "open",
+   "score": null,
+   "rule": "исход матча (90 минут)",
+   "halves": [
+    {
+     "half": 1,
+     "pick": "ничья",
+     "confidence": "средняя",
+     "odds": 1.9,
+     "odds_source": "Фонбет"
+    },
+    {
+     "half": 2,
+     "pick": "ничья",
+     "confidence": "низкая",
+     "odds": 2.4,
+     "odds_source": "Фонбет"
+    }
+   ],
+   "polymarket": {
+    "slug": "lal-val-osa-2026-11-29",
+    "prob": 0.455,
+    "spread": 0.01,
+    "volume": 10531,
+    "liquidity": 203863,
+    "gap_pp": -0.4,
+    "agree": false
+   }
+  },
+  {
+   "league": "АПЛ",
+   "match": "Арсенал — Манчестер Сити",
+   "home": "Арсенал",
+   "away": "Манчестер Сити",
+   "date": "2026-11-29",
+   "kickoff_msk": "19:30",
+   "pick": "П1",
+   "odds": 2.0,
+   "odds_source": "Фонбет",
+   "source_url": "https://sport.vbr.ru/events/football/2026-11-29-arsenal-mancester-siti/",
+   "reason": "Линия Фонбет: 2.00 / 3.85 / 3.70. Оценка — рынок без маржи, ~48% при 50.0% в кэфе. Polymarket: 49.5% (спред 0.01, объём ~$23512) — на 0.5 п.п. ниже кэфа, противоречия нет, но и перевеса нет.",
+   "implied": 0.5,
+   "prob_est": 0.485,
+   "confidence_test": "fail: оценка ниже кэфа",
+   "coupon": false,
+   "result": "open",
+   "score": null,
+   "rule": "исход матча (90 минут)",
+   "halves": [
+    {
+     "half": 1,
+     "pick": "ничья",
+     "confidence": "низкая",
+     "odds": 2.4,
+     "odds_source": "Фонбет"
+    },
+    {
+     "half": 2,
+     "pick": "П Арсенал",
+     "confidence": "средняя",
+     "odds": 2.3,
+     "odds_source": "Фонбет"
+    }
+   ],
+   "polymarket": {
+    "slug": "epl-ars-mac-2026-11-29",
+    "prob": 0.495,
+    "spread": 0.01,
+    "volume": 23512,
+    "liquidity": 409899,
+    "gap_pp": -0.5,
+    "agree": false
+   }
+  },
+  {
+   "league": "Бундеслига",
+   "match": "Боруссия Дортмунд — Байер",
+   "home": "Боруссия Дортмунд",
+   "away": "Байер",
+   "date": "2026-11-29",
+   "kickoff_msk": "21:30",
+   "pick": "П1",
+   "odds": 2.15,
+   "odds_source": "Фонбет",
+   "source_url": "https://sport.vbr.ru/events/football/2026-11-29-borussiia-dortmund-baier-l/",
+   "reason": "Линия Фонбет: 2.15 / 4.00 / 3.05. Оценка — рынок без маржи, ~45% при 46.5% в кэфе. Polymarket: 45.5% (спред 0.01, объём ~$5593) — на 1.0 п.п. ниже кэфа, противоречия нет, но и перевеса нет.",
+   "implied": 0.465,
+   "prob_est": 0.446,
+   "confidence_test": "fail: оценка ниже кэфа",
+   "coupon": false,
+   "result": "open",
+   "score": null,
+   "rule": "исход матча (90 минут)",
+   "halves": [
+    {
+     "half": 1,
+     "pick": "ничья",
+     "confidence": "низкая",
+     "odds": 2.5,
+     "odds_source": "Фонбет"
+    },
+    {
+     "half": 2,
+     "pick": "П Боруссия Дортмунд",
+     "confidence": "низкая",
+     "odds": 2.35,
+     "odds_source": "Фонбет"
+    }
+   ],
+   "polymarket": {
+    "slug": "bun-dor-b04-2026-11-29",
+    "prob": 0.455,
+    "spread": 0.01,
+    "volume": 5593,
+    "liquidity": 136178,
+    "gap_pp": -1.0,
+    "agree": false
+   }
+  },
+  {
+   "league": "Серия A",
+   "match": "Комо — Ювентус",
+   "home": "Комо",
+   "away": "Ювентус",
+   "date": "2026-11-29",
+   "kickoff_msk": "22:45",
+   "pick": "П1",
+   "odds": 2.0,
+   "odds_source": "Фонбет",
+   "source_url": "https://sport.vbr.ru/events/football/2026-11-29-komo-iuventus/",
+   "reason": "Линия Фонбет: 2.00 / 3.55 / 3.80. Оценка — рынок без маржи, ~48% при 50.0% в кэфе. Polymarket: 48.5% (спред 0.01, объём ~$9533) — на 1.5 п.п. ниже кэфа, противоречия нет, но и перевеса нет.",
+   "implied": 0.5,
+   "prob_est": 0.479,
+   "confidence_test": "fail: оценка ниже кэфа",
+   "coupon": false,
+   "result": "open",
+   "score": null,
+   "rule": "исход матча (90 минут)",
+   "halves": [
+    {
+     "half": 1,
+     "pick": "ничья",
+     "confidence": "средняя",
+     "odds": 2.25,
+     "odds_source": "Фонбет"
+    },
+    {
+     "half": 2,
+     "pick": "П Комо",
+     "confidence": "низкая",
+     "odds": 2.35,
+     "odds_source": "Фонбет"
+    }
+   ],
+   "polymarket": {
+    "slug": "sea-com-juv-2026-11-29",
+    "prob": 0.485,
+    "spread": 0.01,
+    "volume": 9533,
+    "liquidity": 133384,
+    "gap_pp": -1.5,
+    "agree": false
+   }
+  }
+ ],
+ "norway": [
+  {
+   "league": "Элитсерия",
+   "match": "Фредрикстад — Олесунн",
+   "home": "Фредрикстад",
+   "away": "Олесунн",
+   "date": "2026-11-29",
+   "kickoff_msk": "16:30",
+   "pick": "пас",
+   "coupon": false,
+   "odds_p1": 1.95,
+   "halves": [
+    {
+     "half": 1,
+     "pick": "П Фредрикстад",
+     "confidence": "низкая",
+     "odds": 2.4,
+     "odds_source": "Фонбет"
+    },
+    {
+     "half": 2,
+     "pick": "П Фредрикстад",
+     "confidence": "средняя",
+     "odds": 2.25,
+     "odds_source": "Фонбет"
+    }
+   ],
+   "source_url": "https://sport.vbr.ru/events/football/2026-11-29-fredrikstad-olesund/",
+   "polymarket": {
+    "slug": "nor-ffk-aal-2026-11-29",
+    "prob": 0.495,
+    "spread": 0.01,
+    "volume": 9,
+    "liquidity": 14685,
+    "gap_pp": -1.8,
+    "agree": false
+   },
+   "reason": "Победа Фредрикстада 1.95 (Фонбет; Винлайн 2.05) проходит по порогу 1.80, но Polymarket (49.5%) ниже вероятности в кэфе — перевеса нет.",
+   "result": "пас",
+   "score": null
+  },
+  {
+   "league": "Элитсерия",
+   "match": "Бранн — Кристиансунн",
+   "home": "Бранн",
+   "away": "Кристиансунн",
+   "date": "2026-11-29",
+   "kickoff_msk": "19:00",
+   "pick": "пас",
+   "coupon": false,
+   "odds_p1": 1.6,
+   "halves": [
+    {
+     "half": 1,
+     "pick": "П Бранн",
+     "confidence": "средняя",
+     "odds": 2.05,
+     "odds_source": "Фонбет"
+    },
+    {
+     "half": 2,
+     "pick": "П Бранн",
+     "confidence": "средняя",
+     "odds": 1.8,
+     "odds_source": "Фонбет"
+    }
+   ],
+   "source_url": "https://sport.vbr.ru/events/football/2026-11-29-brann-kristiansund/",
+   "polymarket": {
+    "slug": "nor-bra-kbk-2026-11-29",
+    "prob": 0.595,
+    "spread": 0.01,
+    "volume": 2317,
+    "liquidity": 23293,
+    "gap_pp": -3.0,
+    "agree": false
+   },
+   "reason": "Бранн — явный фаворит, но победа 1.60 (Фонбет) ниже порога 1.80 для футбола.",
+   "result": "пас",
+   "score": null
+  },
+  {
+   "league": "Элитсерия",
+   "match": "Саннефьорд — Тромсё",
+   "home": "Саннефьорд",
+   "away": "Тромсё",
+   "date": "2026-11-29",
+   "kickoff_msk": "19:00",
+   "pick": "пас",
+   "coupon": false,
+   "odds_p1": 2.45,
+   "halves": [
+    {
+     "half": 1,
+     "pick": "ничья",
+     "confidence": "низкая",
+     "odds": 2.4,
+     "odds_source": "Фонбет"
+    },
+    {
+     "half": 2,
+     "pick": "П Саннефьорд",
+     "confidence": "низкая",
+     "odds": 2.7,
+     "odds_source": "Фонбет"
+    }
+   ],
+   "source_url": "https://sport.vbr.ru/events/football/2026-11-29-sandefyord-tromse/",
+   "polymarket": {
+    "slug": "nor-san-tro-2026-11-29",
+    "prob": 0.385,
+    "spread": 0.01,
+    "volume": 9,
+    "liquidity": 16391,
+    "gap_pp": -2.3,
+    "agree": false
+   },
+   "reason": "Почти равный матч: 2.45 / 3.70 / 2.60 (Фонбет), Polymarket 38.5% / 37.5% — фаворита нет.",
+   "result": "пас",
+   "score": null
+  },
+  {
+   "league": "Элитсерия",
+   "match": "Старт — Сарпсборг",
+   "home": "Старт",
+   "away": "Сарпсборг",
+   "date": "2026-11-29",
+   "kickoff_msk": "19:00",
+   "pick": "пас",
+   "coupon": false,
+   "odds_p1": 2.65,
+   "halves": [
+    {
+     "half": 1,
+     "pick": "ничья",
+     "confidence": "низкая",
+     "odds": 2.6,
+     "odds_source": "Фонбет"
+    },
+    {
+     "half": 2,
+     "pick": "П Сарпсборг",
+     "confidence": "низкая",
+     "odds": 2.5,
+     "odds_source": "Фонбет"
+    }
+   ],
+   "source_url": "https://sport.vbr.ru/events/football/2026-11-29-start-sarpsborg-08/",
+   "polymarket": {
+    "slug": "nor-ik-sar-2026-11-29",
+    "prob": 0.355,
+    "spread": 0.01,
+    "volume": 6,
+    "liquidity": 17363,
+    "gap_pp": -2.2,
+    "agree": false
+   },
+   "reason": "Сарпсборг — небольшой фаворит (2.35, Фонбет), но Polymarket (40.5%) на 2 п.п. ниже кэфа — перевеса нет.",
+   "result": "пас",
+   "score": null
+  },
+  {
+   "league": "Элитсерия",
+   "match": "Викинг — Волеренга",
+   "home": "Викинг",
+   "away": "Волеренга",
+   "date": "2026-11-29",
+   "kickoff_msk": "21:15",
+   "pick": "пас",
+   "coupon": false,
+   "odds_p1": 1.3,
+   "halves": [
+    {
+     "half": 1,
+     "pick": "П Викинг",
+     "confidence": "средняя",
+     "odds": 1.65,
+     "odds_source": "Фонбет"
+    },
+    {
+     "half": 2,
+     "pick": "П Викинг",
+     "confidence": "средняя",
+     "odds": 1.52,
+     "odds_source": "Фонбет"
+    }
+   ],
+   "source_url": "https://sport.vbr.ru/events/football/2026-11-29-viking-fk-volerenga/",
+   "polymarket": {
+    "slug": "nor-vik-vif-2026-11-29",
+    "prob": 0.735,
+    "spread": 0.01,
+    "volume": 128,
+    "liquidity": 11073,
+    "gap_pp": -3.4,
+    "agree": false
+   },
+   "reason": "Викинг — сильный фаворит, но победа 1.30 (Фонбет) далеко ниже порога 1.80.",
+   "result": "пас",
+   "score": null
+  }
+ ],
+ "norway_note": "Норвегия: пас по всем пяти матчам Элитсерии (фавориты ниже 1.80 или Polymarket ниже кэфа); Стабек — Одд (стыки) — 1.72, пас.",
+ "khl_periods": [
+  {
+   "match": "СКА — Салават Юлаев",
+   "home": "СКА",
+   "away": "Салават Юлаев",
+   "kickoff_msk": "14:00",
+   "periods": [
+    {
+     "period": 1,
+     "pick": "П СКА",
+     "confidence": "низкая",
+     "odds": 2.55,
+     "odds_source": "Фонбет"
+    },
+    {
+     "period": 2,
+     "pick": "П СКА",
+     "confidence": "низкая",
+     "odds": 2.45,
+     "odds_source": "Фонбет"
+    },
+    {
+     "period": 3,
+     "pick": "П СКА",
+     "confidence": "низкая",
+     "odds": 2.35,
+     "odds_source": "Фонбет"
+    }
+   ]
+  },
+  {
+   "match": "Нефтехимик — Барыс",
+   "home": "Нефтехимик",
+   "away": "Барыс",
+   "kickoff_msk": "14:00",
+   "periods": [
+    {
+     "period": 1,
+     "pick": "ничья",
+     "confidence": "низкая",
+     "odds": null,
+     "odds_source": null
+    },
+    {
+     "period": 2,
+     "pick": "ничья",
+     "confidence": "низкая",
+     "odds": null,
+     "odds_source": null
+    },
+    {
+     "period": 3,
+     "pick": "ничья",
+     "confidence": "низкая",
+     "odds": null,
+     "odds_source": null
+    }
+   ]
+  },
+  {
+   "match": "Северсталь — Локомотив",
+   "home": "Северсталь",
+   "away": "Локомотив",
+   "kickoff_msk": "17:00",
+   "periods": [
+    {
+     "period": 1,
+     "pick": "П Локомотив",
+     "confidence": "низкая",
+     "odds": 2.47,
+     "odds_source": "Бетсити"
+    },
+    {
+     "period": 2,
+     "pick": "П Локомотив",
+     "confidence": "низкая",
+     "odds": 2.33,
+     "odds_source": "Бетсити"
+    },
+    {
+     "period": 3,
+     "pick": "П Локомотив",
+     "confidence": "низкая",
+     "odds": 2.36,
+     "odds_source": "Бетсити"
+    }
+   ]
+  }
+ ],
+ "nhl_periods": [
+  {
+   "match": "Миннесота @ Чикаго",
+   "key": "MIN@CHI",
+   "kickoff_msk": "22:00 29.11",
+   "periods": [
+    {
+     "period": 1,
+     "pick": "П Миннесота",
+     "confidence": "средняя",
+     "odds": 2.15,
+     "odds_source": "Фонбет"
+    },
+    {
+     "period": 2,
+     "pick": "П Миннесота",
+     "confidence": "средняя",
+     "odds": 2.05,
+     "odds_source": "Фонбет"
+    },
+    {
+     "period": 3,
+     "pick": "П Миннесота",
+     "confidence": "средняя",
+     "odds": 1.98,
+     "odds_source": "Фонбет"
+    }
+   ]
+  },
+  {
+   "match": "Ванкувер @ Бостон",
+   "key": "VAN@BOS",
+   "kickoff_msk": "01:00 30.11",
+   "periods": [
+    {
+     "period": 1,
+     "pick": "П Бостон",
+     "confidence": "средняя",
+     "odds": 2.0,
+     "odds_source": "Фонбет"
+    },
+    {
+     "period": 2,
+     "pick": "П Бостон",
+     "confidence": "средняя",
+     "odds": 1.9,
+     "odds_source": "Фонбет"
+    },
+    {
+     "period": 3,
+     "pick": "П Бостон",
+     "confidence": "средняя",
+     "odds": 1.85,
+     "odds_source": "Фонбет"
+    }
+   ]
+  }
+ ],
+ "del_periods": [
+  {
+   "match": "Адлер Мангейм — Аугсбург",
+   "kickoff_msk": "16:00",
+   "periods": [
+    {
+     "period": 1,
+     "pick": "П Адлер Мангейм",
+     "confidence": "средняя",
+     "odds": 1.92,
+     "odds_source": "Фонбет"
+    },
+    {
+     "period": 2,
+     "pick": "П Адлер Мангейм",
+     "confidence": "средняя",
+     "odds": 1.82,
+     "odds_source": "Фонбет"
+    },
+    {
+     "period": 3,
+     "pick": "П Адлер Мангейм",
+     "confidence": "средняя",
+     "odds": 1.75,
+     "odds_source": "Фонбет"
+    }
+   ]
+  },
+  {
+   "match": "Айсберен Берлин — Бремерхафен",
+   "kickoff_msk": "16:00",
+   "periods": [
+    {
+     "period": 1,
+     "pick": "П Айсберен Берлин",
+     "confidence": "средняя",
+     "odds": 1.97,
+     "odds_source": "Фонбет"
+    },
+    {
+     "period": 2,
+     "pick": "П Айсберен Берлин",
+     "confidence": "средняя",
+     "odds": 1.85,
+     "odds_source": "Фонбет"
+    },
+    {
+     "period": 3,
+     "pick": "П Айсберен Берлин",
+     "confidence": "средняя",
+     "odds": 1.8,
+     "odds_source": "Фонбет"
+    }
+   ]
+  },
+  {
+   "match": "Кёльн — Ингольштадт",
+   "kickoff_msk": "16:00",
+   "periods": [
+    {
+     "period": 1,
+     "pick": "П Кёльн",
+     "confidence": "низкая",
+     "odds": 2.35,
+     "odds_source": "Фонбет"
+    },
+    {
+     "period": 2,
+     "pick": "П Кёльн",
+     "confidence": "средняя",
+     "odds": 2.25,
+     "odds_source": "Фонбет"
+    },
+    {
+     "period": 3,
+     "pick": "П Кёльн",
+     "confidence": "средняя",
+     "odds": 2.15,
+     "odds_source": "Фонбет"
+    }
+   ]
+  },
+  {
+   "match": "Крефельд — Изерлон",
+   "kickoff_msk": "18:30",
+   "periods": [
+    {
+     "period": 1,
+     "pick": "П Крефельд",
+     "confidence": "низкая",
+     "odds": 2.55,
+     "odds_source": "Фонбет"
+    },
+    {
+     "period": 2,
+     "pick": "П Крефельд",
+     "confidence": "низкая",
+     "odds": 2.4,
+     "odds_source": "Фонбет"
+    },
+    {
+     "period": 3,
+     "pick": "П Крефельд",
+     "confidence": "низкая",
+     "odds": 2.35,
+     "odds_source": "Фонбет"
+    }
+   ]
+  },
+  {
+   "match": "Нюрнберг — Франкфурт",
+   "kickoff_msk": "18:30",
+   "periods": [
+    {
+     "period": 1,
+     "pick": "П Нюрнберг",
+     "confidence": "средняя",
+     "odds": 1.9,
+     "odds_source": "Фонбет"
+    },
+    {
+     "period": 2,
+     "pick": "П Нюрнберг",
+     "confidence": "средняя",
+     "odds": 1.8,
+     "odds_source": "Фонбет"
+    },
+    {
+     "period": 3,
+     "pick": "П Нюрнберг",
+     "confidence": "средняя",
+     "odds": 1.75,
+     "odds_source": "Фонбет"
+    }
+   ]
+  },
+  {
+   "match": "Ред Булл Мюнхен — Штраубинг",
+   "kickoff_msk": "18:30",
+   "periods": [
+    {
+     "period": 1,
+     "pick": "П Ред Булл Мюнхен",
+     "confidence": "средняя",
+     "odds": 2.25,
+     "odds_source": "Фонбет"
+    },
+    {
+     "period": 2,
+     "pick": "П Ред Булл Мюнхен",
+     "confidence": "средняя",
+     "odds": 2.15,
+     "odds_source": "Фонбет"
+    },
+    {
+     "period": 3,
+     "pick": "П Ред Булл Мюнхен",
+     "confidence": "средняя",
+     "odds": 2.1,
+     "odds_source": "Фонбет"
+    }
+   ]
+  },
+  {
+   "match": "Швеннинген — Вольфсбург",
+   "kickoff_msk": "21:00",
+   "periods": [
+    {
+     "period": 1,
+     "pick": "П Швеннинген",
+     "confidence": "низкая",
+     "odds": 2.55,
+     "odds_source": "Фонбет"
+    },
+    {
+     "period": 2,
+     "pick": "П Швеннинген",
+     "confidence": "низкая",
+     "odds": 2.45,
+     "odds_source": "Фонбет"
+    },
+    {
+     "period": 3,
+     "pick": "П Швеннинген",
+     "confidence": "низкая",
+     "odds": 2.35,
+     "odds_source": "Фонбет"
+    }
+   ]
+  }
+ ],
+ "khl_index": {
+  "source": "maxkhl.ru — ошибка сертификата, /games 404, на главной заглушка; не используем",
+  "matches": [
+   {
+    "match": "СКА — Салават Юлаев",
+    "home_win": null,
+    "away_win": null,
+    "draw60": null,
+    "reg_time": "н/д",
+    "xg": "н/д",
+    "reliability": null,
+    "favourite": null,
+    "favourite_won": null,
+    "score": null
+   },
+   {
+    "match": "Нефтехимик — Барыс",
+    "home_win": null,
+    "away_win": null,
+    "draw60": null,
+    "reg_time": "н/д",
+    "xg": "н/д",
+    "reliability": null,
+    "favourite": null,
+    "favourite_won": null,
+    "score": null
+   },
+   {
+    "match": "Северсталь — Локомотив",
+    "home_win": null,
+    "away_win": null,
+    "draw60": null,
+    "reg_time": "н/д",
+    "xg": "н/д",
+    "reliability": null,
+    "favourite": null,
+    "favourite_won": null,
+    "score": null
+   }
+  ]
+ },
+ "khl_polymarket": {
+  "СКА — Салават Юлаев": {
+   "slug": "khl-ska-sal-2026-11-29",
+   "prob_home": 0.54,
+   "volume": 610,
+   "note": "рынок с ОТ; ставок КХЛ нет (нет индекса)"
+  },
+  "Нефтехимик — Барыс": {
+   "slug": "khl-nef-bar-2026-11-29",
+   "prob_home": 0.525,
+   "volume": 598,
+   "note": "рынок с ОТ; ставок КХЛ нет (нет индекса)"
+  },
+  "Северсталь — Локомотив": {
+   "slug": "khl-sev-lok-2026-11-29",
+   "prob_home": 0.375,
+   "volume": 0,
+   "note": "рынок с ОТ; ставок КХЛ нет (нет индекса)"
+  }
+ },
+ "polymarket_coupon": {
+  "S1": {
+   "team": "Миннесота",
+   "prob": 0.695,
+   "spread": 0.01,
+   "volume": 355,
+   "liquidity": 70360,
+   "implied": 0.571,
+   "est": 0.59,
+   "slug": "nhl-min-chi-2026-11-29",
+   "agree": true,
+   "thin": true,
+   "note": "рынок с ОТ; кэф на основное время — только проверка: вероятность в кэфе ниже PM; объём маленький"
+  }
+ }
+}

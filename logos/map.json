@@ -692,7 +692,10 @@
   "Ле-Ман": "logos/fb/lemans.png",
   "Ле Ман": "logos/fb/lemans.png",
   "Элверсберг": "logos/fb/elversberg.png",
-  "Эльферсберг": "logos/fb/elversberg.png"
+  "Эльферсберг": "logos/fb/elversberg.png",
+  "Валенсия": "logos/fb/valencia.png",
+  "Комо": "logos/fb/como.png",
+  "Боруссия Дортмунд": "logos/fb/dortmund.png"
  },
  "files": {
   "logos/khl/lokomotiv.png": {
@@ -2042,6 +2045,14 @@
   "logos/fb/elversberg.png": {
    "league": "fb",
    "name": "Элверсберг"
+  },
+  "logos/fb/valencia.png": {
+   "league": "fb",
+   "name": "Валенсия"
+  },
+  "logos/fb/como.png": {
+   "league": "fb",
+   "name": "Комо"
   }
  }
 }
