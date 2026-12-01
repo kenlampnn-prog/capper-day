@@ -18,8 +18,8 @@
    "prob_est": 0.61,
    "confidence_test": "fail: оценка ниже кэфа",
    "coupon": false,
-   "result": "open",
-   "score": null,
+   "result": "loss",
+   "score": "3:2 (2:0, 1:1, 0:1)",
    "rule": "основное время",
    "periods": [
     {
@@ -27,21 +27,24 @@
      "pick": "П Локо-76",
      "confidence": "средняя",
      "odds": 1.95,
-     "odds_source": "Фонбет"
+     "odds_source": "Фонбет",
+     "result": "loss"
     },
     {
      "period": 2,
      "pick": "П Локо-76",
      "confidence": "средняя",
      "odds": 1.85,
-     "odds_source": "Фонбет"
+     "odds_source": "Фонбет",
+     "result": "loss"
     },
     {
      "period": 3,
      "pick": "П Локо-76",
      "confidence": "средняя",
      "odds": 1.85,
-     "odds_source": "Фонбет"
+     "odds_source": "Фонбет",
+     "result": "win"
     }
    ]
   },
@@ -61,8 +64,8 @@
    "prob_est": 0.492,
    "confidence_test": "fail: оценка ниже кэфа",
    "coupon": false,
-   "result": "open",
-   "score": null,
+   "result": "win",
+   "score": "7:4 (1:0, 4:1, 2:3)",
    "rule": "основное время",
    "periods": [
     {
@@ -70,21 +73,24 @@
      "pick": "П Академия Михайлова",
      "confidence": "низкая",
      "odds": 2.45,
-     "odds_source": "Фонбет"
+     "odds_source": "Фонбет",
+     "result": "win"
     },
     {
      "period": 2,
      "pick": "П Академия Михайлова",
      "confidence": "средняя",
      "odds": 2.3,
-     "odds_source": "Фонбет"
+     "odds_source": "Фонбет",
+     "result": "win"
     },
     {
      "period": 3,
      "pick": "П Академия Михайлова",
      "confidence": "средняя",
      "odds": 2.3,
-     "odds_source": "Фонбет"
+     "odds_source": "Фонбет",
+     "result": "loss"
     }
    ]
   }
@@ -107,8 +113,8 @@
    "prob_est": 0.488,
    "confidence_test": "fail: оценка ниже кэфа",
    "coupon": false,
-   "result": "open",
-   "score": null,
+   "result": "win",
+   "score": "0:1 (1-й тайм 0:0)",
    "rule": "исход матча (90 минут)",
    "halves": [
     {
@@ -116,14 +122,16 @@
      "pick": "П Трабзонспор",
      "confidence": "низкая",
      "odds": 2.4,
-     "odds_source": "Фонбет"
+     "odds_source": "Фонбет",
+     "result": "loss"
     },
     {
      "half": 2,
      "pick": "П Трабзонспор",
      "confidence": "средняя",
      "odds": 2.25,
-     "odds_source": "Фонбет"
+     "odds_source": "Фонбет",
+     "result": "win"
     }
    ],
    "polymarket": {
@@ -152,8 +160,8 @@
    "prob_est": 0.518,
    "confidence_test": "fail: оценка ниже кэфа",
    "coupon": false,
-   "result": "open",
-   "score": null,
+   "result": "win",
+   "score": "1:2 (1-й тайм 1:2)",
    "rule": "исход матча (90 минут)",
    "halves": [
     {
@@ -161,14 +169,16 @@
      "pick": "П Аталанта",
      "confidence": "средняя",
      "odds": 2.3,
-     "odds_source": "Фонбет"
+     "odds_source": "Фонбет",
+     "result": "win"
     },
     {
      "half": 2,
      "pick": "П Аталанта",
      "confidence": "средняя",
      "odds": 2.13,
-     "odds_source": "Фонбет"
+     "odds_source": "Фонбет",
+     "result": "loss"
     }
    ],
    "polymarket": {
@@ -197,8 +207,8 @@
    "prob_est": 0.443,
    "confidence_test": "fail: оценка ниже кэфа",
    "coupon": false,
-   "result": "open",
-   "score": null,
+   "result": "loss",
+   "score": "1:1 (1-й тайм 1:1)",
    "rule": "исход матча (90 минут)",
    "halves": [
     {
@@ -206,14 +216,16 @@
      "pick": "П Бешикташ",
      "confidence": "низкая",
      "odds": 2.5,
-     "odds_source": "Фонбет"
+     "odds_source": "Фонбет",
+     "result": "loss"
     },
     {
      "half": 2,
      "pick": "П Бешикташ",
      "confidence": "низкая",
      "odds": 2.35,
-     "odds_source": "Фонбет"
+     "odds_source": "Фонбет",
+     "result": "loss"
     }
    ],
    "polymarket": {
@@ -242,8 +254,8 @@
    "prob_est": 0.487,
    "confidence_test": "fail: оценка ниже кэфа",
    "coupon": false,
-   "result": "open",
-   "score": null,
+   "result": "loss",
+   "score": "0:0 (1-й тайм 0:0)",
    "rule": "исход матча (90 минут)",
    "halves": [
     {
@@ -251,14 +263,16 @@
      "pick": "ничья",
      "confidence": "средняя",
      "odds": 1.95,
-     "odds_source": "Фонбет"
+     "odds_source": "Фонбет",
+     "result": "win"
     },
     {
      "half": 2,
      "pick": "ничья",
      "confidence": "средняя",
      "odds": 2.2,
-     "odds_source": "Фонбет"
+     "odds_source": "Фонбет",
+     "result": "win"
     }
    ],
    "polymarket": {
@@ -289,14 +303,16 @@
      "pick": "П Лиллестрём",
      "confidence": "средняя",
      "odds": 2.06,
-     "odds_source": "Марафон"
+     "odds_source": "Марафон",
+     "result": "win"
     },
     {
      "half": 2,
      "pick": "П Лиллестрём",
      "confidence": "средняя",
      "odds": 1.88,
-     "odds_source": "Марафон"
+     "odds_source": "Марафон",
+     "result": "win"
     }
    ],
    "source_url": "https://sport.vbr.ru/events/football/2026-11-30-lillestrem-xem-kam/",
@@ -311,7 +327,7 @@
    },
    "reason": "Лиллестрём — фаворит, но победа 1.59 (Марафон; Винлайн 1.61, Бетсити 1.65; у Фонбета утром линии нет) ниже порога 1.80 для футбола.",
    "result": "пас",
-   "score": null
+   "score": "2:0 (1-й тайм 1:0)"
   }
  ],
  "norway_note": "Норвегия: Лиллестрём — ХамКам, победа Лиллестрёма 1.59 (Марафон) — ниже 1.80, пас.",
@@ -327,23 +343,27 @@
      "pick": "П Металлург Мг",
      "confidence": "средняя",
      "odds": 2.14,
-     "odds_source": "Бетсити"
+     "odds_source": "Бетсити",
+     "result": "loss"
     },
     {
      "period": 2,
      "pick": "П Металлург Мг",
      "confidence": "средняя",
      "odds": 2.0,
-     "odds_source": "Бетсити"
+     "odds_source": "Бетсити",
+     "result": "loss"
     },
     {
      "period": 3,
      "pick": "П Металлург Мг",
      "confidence": "средняя",
      "odds": 2.03,
-     "odds_source": "Бетсити"
+     "odds_source": "Бетсити",
+     "result": "loss"
     }
-   ]
+   ],
+   "score": "5:2 (2:1, 2:1, 1:0)"
   },
   {
    "match": "Динамо М — Торпедо",
@@ -356,23 +376,27 @@
      "pick": "ничья",
      "confidence": "низкая",
      "odds": 2.33,
-     "odds_source": "Марафон"
+     "odds_source": "Марафон",
+     "result": "win"
     },
     {
      "period": 2,
      "pick": "П Динамо М",
      "confidence": "низкая",
      "odds": 2.67,
-     "odds_source": "Марафон"
+     "odds_source": "Марафон",
+     "result": "win"
     },
     {
      "period": 3,
      "pick": "П Динамо М",
      "confidence": "низкая",
      "odds": 2.64,
-     "odds_source": "Марафон"
+     "odds_source": "Марафон",
+     "result": "loss"
     }
-   ]
+   ],
+   "score": "2:1 (1:1, 1:0, 0:0)"
   },
   {
    "match": "Сочи — Адмирал",
@@ -385,23 +409,27 @@
      "pick": "ничья",
      "confidence": "низкая",
      "odds": 2.65,
-     "odds_source": "Фонбет"
+     "odds_source": "Фонбет",
+     "result": "loss"
     },
     {
      "period": 2,
      "pick": "П Адмирал",
      "confidence": "низкая",
      "odds": 2.65,
-     "odds_source": "Фонбет"
+     "odds_source": "Фонбет",
+     "result": "win"
     },
     {
      "period": 3,
      "pick": "П Адмирал",
      "confidence": "низкая",
      "odds": 2.55,
-     "odds_source": "Фонбет"
+     "odds_source": "Фонбет",
+     "result": "loss"
     }
-   ]
+   ],
+   "score": "1:4 (0:2, 0:1, 1:1)"
   },
   {
    "match": "ЦСКА — Шанхай Дрэгонс",
@@ -414,23 +442,27 @@
      "pick": "П ЦСКА",
      "confidence": "средняя",
      "odds": 1.85,
-     "odds_source": "Фонбет"
+     "odds_source": "Фонбет",
+     "result": "loss"
     },
     {
      "period": 2,
      "pick": "П ЦСКА",
      "confidence": "средняя",
      "odds": 1.75,
-     "odds_source": "Фонбет"
+     "odds_source": "Фонбет",
+     "result": "loss"
     },
     {
      "period": 3,
      "pick": "П ЦСКА",
      "confidence": "средняя",
      "odds": 1.7,
-     "odds_source": "Фонбет"
+     "odds_source": "Фонбет",
+     "result": "win"
     }
-   ]
+   ],
+   "score": "4:5 ОТ (0:2, 1:2, 3:0)"
   }
  ],
  "nhl_periods": [
@@ -444,23 +476,27 @@
      "pick": "П Оттава",
      "confidence": "низкая",
      "odds": 2.55,
-     "odds_source": "Фонбет"
+     "odds_source": "Фонбет",
+     "result": "loss"
     },
     {
      "period": 2,
      "pick": "П Оттава",
      "confidence": "низкая",
      "odds": 2.4,
-     "odds_source": "Фонбет"
+     "odds_source": "Фонбет",
+     "result": "win"
     },
     {
      "period": 3,
      "pick": "П Оттава",
      "confidence": "низкая",
      "odds": 2.35,
-     "odds_source": "Фонбет"
+     "odds_source": "Фонбет",
+     "result": "win"
     }
-   ]
+   ],
+   "score": "Оттава 3:2 Нэшвилл"
   },
   {
    "match": "Каролина @ Рейнджерс",
@@ -472,23 +508,27 @@
      "pick": "П Каролина",
      "confidence": "средняя",
      "odds": 2.25,
-     "odds_source": "Фонбет"
+     "odds_source": "Фонбет",
+     "result": "win"
     },
     {
      "period": 2,
      "pick": "П Каролина",
      "confidence": "средняя",
      "odds": 2.15,
-     "odds_source": "Фонбет"
+     "odds_source": "Фонбет",
+     "result": "win"
     },
     {
      "period": 3,
      "pick": "П Каролина",
      "confidence": "средняя",
      "odds": 2.07,
-     "odds_source": "Фонбет"
+     "odds_source": "Фонбет",
+     "result": "win"
     }
-   ]
+   ],
+   "score": "Каролина 5:0 Рейнджерс"
   },
   {
    "match": "Коламбус @ Питтсбург",
@@ -500,23 +540,27 @@
      "pick": "П Питтсбург",
      "confidence": "низкая",
      "odds": 2.65,
-     "odds_source": "Фонбет"
+     "odds_source": "Фонбет",
+     "result": "win"
     },
     {
      "period": 2,
      "pick": "П Питтсбург",
      "confidence": "низкая",
      "odds": 2.5,
-     "odds_source": "Фонбет"
+     "odds_source": "Фонбет",
+     "result": "loss"
     },
     {
      "period": 3,
      "pick": "П Питтсбург",
      "confidence": "низкая",
      "odds": 2.45,
-     "odds_source": "Фонбет"
+     "odds_source": "Фонбет",
+     "result": "loss"
     }
-   ]
+   ],
+   "score": "Коламбус 5:3 Питтсбург"
   },
   {
    "match": "Филадельфия @ Торонто",
@@ -528,23 +572,27 @@
      "pick": "П Торонто",
      "confidence": "низкая",
      "odds": 2.55,
-     "odds_source": "Фонбет"
+     "odds_source": "Фонбет",
+     "result": "loss"
     },
     {
      "period": 2,
      "pick": "П Торонто",
      "confidence": "низкая",
      "odds": 2.45,
-     "odds_source": "Фонбет"
+     "odds_source": "Фонбет",
+     "result": "win"
     },
     {
      "period": 3,
      "pick": "П Торонто",
      "confidence": "низкая",
      "odds": 2.4,
-     "odds_source": "Фонбет"
+     "odds_source": "Фонбет",
+     "result": "loss"
     }
-   ]
+   ],
+   "score": "Филадельфия 2:3 Торонто"
   },
   {
    "match": "Чикаго @ Виннипег",
@@ -556,23 +604,27 @@
      "pick": "П Виннипег",
      "confidence": "средняя",
      "odds": 2.05,
-     "odds_source": "Фонбет"
+     "odds_source": "Фонбет",
+     "result": "win"
     },
     {
      "period": 2,
      "pick": "П Виннипег",
      "confidence": "средняя",
      "odds": 1.95,
-     "odds_source": "Фонбет"
+     "odds_source": "Фонбет",
+     "result": "loss"
     },
     {
      "period": 3,
      "pick": "П Виннипег",
      "confidence": "средняя",
      "odds": 1.9,
-     "odds_source": "Фонбет"
+     "odds_source": "Фонбет",
+     "result": "loss"
     }
-   ]
+   ],
+   "score": "Чикаго 3:2 Виннипег"
   },
   {
    "match": "Монреаль @ Юта",
@@ -584,23 +636,27 @@
      "pick": "П Монреаль",
      "confidence": "низкая",
      "odds": 2.7,
-     "odds_source": "Фонбет"
+     "odds_source": "Фонбет",
+     "result": "loss"
     },
     {
      "period": 2,
      "pick": "П Юта",
      "confidence": "низкая",
      "odds": 2.6,
-     "odds_source": "Фонбет"
+     "odds_source": "Фонбет",
+     "result": "loss"
     },
     {
      "period": 3,
      "pick": "П Монреаль",
      "confidence": "низкая",
      "odds": 2.5,
-     "odds_source": "Фонбет"
+     "odds_source": "Фонбет",
+     "result": "loss"
     }
-   ]
+   ],
+   "score": "Монреаль 0:0 Юта после трёх периодов (ОТ/буллиты шли во время расчёта)"
   }
  ],
  "del_periods": [],
@@ -617,7 +673,7 @@
     "reliability": null,
     "favourite": null,
     "favourite_won": null,
-    "score": null
+    "score": "5:2 (2:1, 2:1, 1:0)"
    },
    {
     "match": "Динамо М — Торпедо",
@@ -629,7 +685,7 @@
     "reliability": null,
     "favourite": null,
     "favourite_won": null,
-    "score": null
+    "score": "2:1 (1:1, 1:0, 0:0)"
    },
    {
     "match": "Сочи — Адмирал",
@@ -641,7 +697,7 @@
     "reliability": null,
     "favourite": null,
     "favourite_won": null,
-    "score": null
+    "score": "1:4 (0:2, 0:1, 1:1)"
    },
    {
     "match": "ЦСКА — Шанхай Дрэгонс",
@@ -653,7 +709,7 @@
     "reliability": null,
     "favourite": null,
     "favourite_won": null,
-    "score": null
+    "score": "4:5 ОТ (0:2, 1:2, 3:0)"
    }
   ]
  },
@@ -697,5 +753,124 @@
    "thin": false,
    "note": "рынок с ОТ; кэф на основное время — только проверка: вероятность в кэфе ниже PM"
   }
+ },
+ "graded": {
+  "khl_periods": [
+   4,
+   12
+  ],
+  "nhl_periods": [
+   8,
+   18
+  ],
+  "mhl_periods": [
+   3,
+   6
+  ],
+  "del_periods": [
+   0,
+   0
+  ],
+  "football_halves": [
+   6,
+   10
+  ],
+  "mhl": "1/2",
+  "football_best": "2/4",
+  "khl_rows": [
+   [
+    "Сибирь — Металлург Мг",
+    "2:1, 2:1, 1:0",
+    0
+   ],
+   [
+    "Динамо М — Торпедо",
+    "1:1, 1:0, 0:0",
+    2
+   ],
+   [
+    "Сочи — Адмирал",
+    "0:2, 0:1, 1:1",
+    1
+   ],
+   [
+    "ЦСКА — Шанхай Дрэгонс",
+    "0:2, 1:2, 3:0",
+    1
+   ]
+  ],
+  "nhl_rows": [
+   [
+    "Оттава @ Нэшвилл",
+    "1:0, 1:2, 0:1",
+    2
+   ],
+   [
+    "Каролина @ Рейнджерс",
+    "0:1, 0:1, 0:3",
+    3
+   ],
+   [
+    "Коламбус @ Питтсбург",
+    "2:1, 0:1, 1:3",
+    1
+   ],
+   [
+    "Филадельфия @ Торонто",
+    "0:1, 2:0, 1:1",
+    1
+   ],
+   [
+    "Чикаго @ Виннипег",
+    "1:0, 1:2, 0:1",
+    1
+   ],
+   [
+    "Монреаль @ Юта",
+    "0:0, 0:0, 0:0",
+    0
+   ]
+  ],
+  "mhl_rows": [
+   [
+    "Молот — Локо-76",
+    "2:0, 1:1, 0:1",
+    1
+   ],
+   [
+    "Академия Михайлова — Кузнецкие Медведи",
+    "1:0, 4:1, 2:3",
+    2
+   ]
+  ],
+  "del_rows": [],
+  "half_rows": [
+   [
+    "Гёзтепе — Трабзонспор",
+    "0:0, 0:1",
+    1
+   ],
+   [
+    "Лечче — Аталанта",
+    "1:2, 0:0",
+    1
+   ],
+   [
+    "Бешикташ — Галатасарай",
+    "1:1, 0:0",
+    0
+   ],
+   [
+    "Эспаньол — Хетафе",
+    "0:0, 0:0",
+    2
+   ],
+   [
+    "Лиллестрём — ХамКам",
+    "1:0, 1:0",
+    2
+   ]
+  ],
+  "khl_index": "н/д — сайт недоступен"
  }
 }
