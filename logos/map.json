@@ -708,7 +708,16 @@
   "Хольштайн Киль": "logos/fb/holstein_kiel.png",
   "Хольштайн": "logos/fb/holstein_kiel.png",
   "Holstein Kiel": "logos/fb/holstein_kiel.png",
-  "Академия Михайлова U20": "logos/mhl/akademiya_mikhailova.png"
+  "Академия Михайлова U20": "logos/mhl/akademiya_mikhailova.png",
+  "Омония": "logos/fb/omonia.png",
+  "Пафос": "logos/fb/pafos.png",
+  "Университатя Крайова": "logos/fb/craiova.png",
+  "Университатя": "logos/fb/craiova.png",
+  "Динамо Бухарест": "logos/fb/dinamo_bucuresti.png",
+  "Кориа": "logos/fb/coria.png",
+  "Сарагоса": "logos/fb/zaragoza.png",
+  "Реал Сарагоса": "logos/fb/zaragoza.png",
+  "Бургос": "logos/fb/burgos.png"
  },
  "files": {
   "logos/khl/lokomotiv.png": {
@@ -2090,6 +2099,41 @@
   "logos/fb/holstein_kiel.png": {
    "league": "fb",
    "name": "Хольштайн Киль"
+  },
+  "logos/fb/omonia.png": {
+   "league": "fb",
+   "name": "Омония",
+   "source": "en.wikipedia.org Special:FilePath/AC Omonia logo.svg"
+  },
+  "logos/fb/pafos.png": {
+   "league": "fb",
+   "name": "Пафос",
+   "source": "en.wikipedia.org Special:FilePath/Pafos FC crest.svg"
+  },
+  "logos/fb/craiova.png": {
+   "league": "fb",
+   "name": "Университатя Крайова",
+   "source": "en.wikipedia.org Special:FilePath/CS Universitatea Craiova logo.svg"
+  },
+  "logos/fb/dinamo_bucuresti.png": {
+   "league": "fb",
+   "name": "Динамо Бухарест",
+   "source": "en.wikipedia.org Special:FilePath/FC Dinamo București - logo 2026.svg"
+  },
+  "logos/fb/coria.png": {
+   "league": "fb",
+   "name": "Кориа",
+   "source": "en.wikipedia.org Special:FilePath/Coria CF.png"
+  },
+  "logos/fb/zaragoza.png": {
+   "league": "fb",
+   "name": "Сарагоса",
+   "source": "en.wikipedia.org Special:FilePath/Real Zaragoza logo.svg"
+  },
+  "logos/fb/burgos.png": {
+   "league": "fb",
+   "name": "Бургос",
+   "source": "en.wikipedia.org Special:FilePath/Burgos_CF_logo.svg"
   }
  }
 }
