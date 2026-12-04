@@ -717,7 +717,10 @@
   "Кориа": "logos/fb/coria.png",
   "Сарагоса": "logos/fb/zaragoza.png",
   "Реал Сарагоса": "logos/fb/zaragoza.png",
-  "Бургос": "logos/fb/burgos.png"
+  "Бургос": "logos/fb/burgos.png",
+  "Телстар": "logos/fb/telstar.png",
+  "Гронинген": "logos/fb/groningen.png",
+  "Шеффилд Юнайтед": "logos/fb/sheffield_utd.png"
  },
  "files": {
   "logos/khl/lokomotiv.png": {
