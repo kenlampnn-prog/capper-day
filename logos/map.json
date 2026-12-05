@@ -720,7 +720,9 @@
   "Бургос": "logos/fb/burgos.png",
   "Телстар": "logos/fb/telstar.png",
   "Гронинген": "logos/fb/groningen.png",
-  "Шеффилд Юнайтед": "logos/fb/sheffield_utd.png"
+  "Шеффилд Юнайтед": "logos/fb/sheffield_utd.png",
+  "Ноттингем Форест": "logos/fb/nottingham_forest.png",
+  "Ноттингем": "logos/fb/nottingham_forest.png"
  },
  "files": {
   "logos/khl/lokomotiv.png": {
@@ -2137,6 +2139,10 @@
    "league": "fb",
    "name": "Бургос",
    "source": "en.wikipedia.org Special:FilePath/Burgos_CF_logo.svg"
+  },
+  "logos/fb/nottingham_forest.png": {
+   "league": "fb",
+   "name": "Ноттингем Форест"
   }
  }
 }
