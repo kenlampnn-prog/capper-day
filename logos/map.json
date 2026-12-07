@@ -723,7 +723,13 @@
   "Шеффилд Юнайтед": "logos/fb/sheffield_utd.png",
   "Ноттингем Форест": "logos/fb/nottingham_forest.png",
   "Ноттингем": "logos/fb/nottingham_forest.png",
-  "Фулхэм": "logos/fb/fulham.png"
+  "Фулхэм": "logos/fb/fulham.png",
+  "Сассуоло": "logos/fb/sassuolo.png",
+  "Кадис": "logos/fb/cadiz.png",
+  "Висла Плоцк": "logos/fb/wisla_plock.png",
+  "Шлёнск": "logos/fb/slask.png",
+  "Шлёнск Вроцлав": "logos/fb/slask.png",
+  "Шленск Вроцлав": "logos/fb/slask.png"
  },
  "files": {
   "logos/khl/lokomotiv.png": {
@@ -2144,6 +2150,22 @@
   "logos/fb/nottingham_forest.png": {
    "league": "fb",
    "name": "Ноттингем Форест"
+  },
+  "logos/fb/sassuolo.png": {
+   "league": "fb",
+   "name": "Сассуоло"
+  },
+  "logos/fb/cadiz.png": {
+   "league": "fb",
+   "name": "Кадис"
+  },
+  "logos/fb/wisla_plock.png": {
+   "league": "fb",
+   "name": "Висла Плоцк"
+  },
+  "logos/fb/slask.png": {
+   "league": "fb",
+   "name": "Шлёнск Вроцлав"
   }
  }
 }
