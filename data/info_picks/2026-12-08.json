@@ -1,0 +1,1083 @@
+{
+ "date": "2026-12-08",
+ "note": "Информационные прогнозы: не в купоне и не в банке. Грейдить на следующий день. Купон 8.12 — Питтсбург осн. и Нэшвилл осн. (НХЛ). КХЛ — пауза до 15.12; Элитсерия/OBOS не играют.",
+ "mhl": [
+  {
+   "league": "МХЛ",
+   "match": "Стальные Лисы — МХК Динамо Москва",
+   "home": "Стальные Лисы",
+   "away": "МХК Динамо Москва",
+   "date": "2026-12-08",
+   "kickoff_msk": "16:30",
+   "pick": "П1 (осн.)",
+   "odds": 1.8,
+   "odds_source": "Фонбет",
+   "source_url": "https://sport.vbr.ru/events/hockey/2026-12-08-stalnye-lisy-dyn-moscow/",
+   "reason": "Линия Фонбет в основное время: 1.80 / 4.40 / 3.35. Оценка — вероятность по рынку без маржи, ~51% при 55.6% в кэфе — справочно.",
+   "implied": 0.556,
+   "prob_est": 0.514,
+   "confidence_test": "fail: оценка ниже кэфа",
+   "coupon": false,
+   "result": "open",
+   "score": null,
+   "rule": "основное время"
+  },
+  {
+   "league": "МХЛ",
+   "match": "Локо-76 — Омские Ястребы",
+   "home": "Локо-76",
+   "away": "Омские Ястребы",
+   "date": "2026-12-08",
+   "kickoff_msk": "18:30",
+   "pick": "П2 (осн.)",
+   "odds": 1.85,
+   "odds_source": "Фонбет",
+   "source_url": "https://sport.vbr.ru/events/hockey/2026-12-08-loko-76-omskie-iastreby/",
+   "reason": "Вчера эти же команды: Ястребы выиграли 3:2 в основное время (0:0, 2:0, 1:2). Линия Фонбет в основное время: 3.20 / 4.30 / 1.85. Оценка — вероятность по рынку без маржи, ~50% при 54.1% в кэфе — справочно.",
+   "implied": 0.541,
+   "prob_est": 0.498,
+   "confidence_test": "fail: оценка ниже кэфа",
+   "coupon": false,
+   "result": "open",
+   "score": null,
+   "rule": "основное время"
+  }
+ ],
+ "mhl_periods": [
+  {
+   "match": "Стальные Лисы — МХК Динамо Москва",
+   "kickoff_msk": "16:30",
+   "slug": "2026-12-08-stalnye-lisy-dyn-moscow",
+   "periods": [
+    {
+     "period": 1,
+     "pick": "П Стальные Лисы",
+     "confidence": "средняя",
+     "odds": 2.3,
+     "odds_source": "Фонбет"
+    },
+    {
+     "period": 2,
+     "pick": "П Стальные Лисы",
+     "confidence": "средняя",
+     "odds": 2.18,
+     "odds_source": "Фонбет"
+    },
+    {
+     "period": 3,
+     "pick": "П Стальные Лисы",
+     "confidence": "средняя",
+     "odds": 2.17,
+     "odds_source": "Фонбет"
+    }
+   ]
+  },
+  {
+   "match": "Чайка — Кузнецкие Медведи",
+   "kickoff_msk": "18:30",
+   "slug": "2026-12-08-caika-niznii-novgorod-kuzneckie-medvedi",
+   "periods": [
+    {
+     "period": 1,
+     "pick": "П Чайка",
+     "confidence": "средняя",
+     "odds": 1.75,
+     "odds_source": "Фонбет"
+    },
+    {
+     "period": 2,
+     "pick": "П Чайка",
+     "confidence": "средняя",
+     "odds": 1.65,
+     "odds_source": "Фонбет"
+    },
+    {
+     "period": 3,
+     "pick": "П Чайка",
+     "confidence": "средняя",
+     "odds": 1.65,
+     "odds_source": "Фонбет"
+    }
+   ]
+  },
+  {
+   "match": "Локо-76 — Омские Ястребы",
+   "kickoff_msk": "18:30",
+   "slug": "2026-12-08-loko-76-omskie-iastreby",
+   "periods": [
+    {
+     "period": 1,
+     "pick": "П Омские Ястребы",
+     "confidence": "низкая",
+     "odds": 2.35,
+     "odds_source": "Фонбет"
+    },
+    {
+     "period": 2,
+     "pick": "П Омские Ястребы",
+     "confidence": "средняя",
+     "odds": 2.25,
+     "odds_source": "Фонбет"
+    },
+    {
+     "period": 3,
+     "pick": "П Омские Ястребы",
+     "confidence": "средняя",
+     "odds": 2.25,
+     "odds_source": "Фонбет"
+    }
+   ]
+  },
+  {
+   "match": "МХК Спартак МАХ — Сахалинские Акулы",
+   "kickoff_msk": "18:30",
+   "slug": "2026-12-08-mxk-spartak-max-saxalinskie-akuly",
+   "periods": [
+    {
+     "period": 1,
+     "pick": "ничья",
+     "confidence": "низкая",
+     "odds": 2.6,
+     "odds_source": "Фонбет"
+    },
+    {
+     "period": 2,
+     "pick": "П Сахалинские Акулы",
+     "confidence": "низкая",
+     "odds": 2.55,
+     "odds_source": "Фонбет"
+    },
+    {
+     "period": 3,
+     "pick": "П Сахалинские Акулы",
+     "confidence": "низкая",
+     "odds": 2.5,
+     "odds_source": "Фонбет"
+    }
+   ]
+  },
+  {
+   "match": "Спутник Альметьевск — Молот",
+   "kickoff_msk": "18:30",
+   "slug": "2026-12-08-sputnik-almetevsk-molot-perm",
+   "periods": [
+    {
+     "period": 1,
+     "pick": "П Спутник Альметьевск",
+     "confidence": "низкая",
+     "odds": 2.65,
+     "odds_source": "Фонбет"
+    },
+    {
+     "period": 2,
+     "pick": "П Спутник Альметьевск",
+     "confidence": "низкая",
+     "odds": 2.55,
+     "odds_source": "Фонбет"
+    },
+    {
+     "period": 3,
+     "pick": "П Спутник Альметьевск",
+     "confidence": "низкая",
+     "odds": 2.5,
+     "odds_source": "Фонбет"
+    }
+   ]
+  },
+  {
+   "match": "Академия Михайлова — Белые Медведи",
+   "kickoff_msk": "19:00",
+   "slug": "2026-12-08-mikhaylov-academy-u20-belye-medvedi",
+   "periods": [
+    {
+     "period": 1,
+     "pick": "П Академия Михайлова",
+     "confidence": "низкая",
+     "odds": 2.55,
+     "odds_source": "Фонбет"
+    },
+    {
+     "period": 2,
+     "pick": "П Академия Михайлова",
+     "confidence": "низкая",
+     "odds": 2.45,
+     "odds_source": "Фонбет"
+    },
+    {
+     "period": 3,
+     "pick": "П Академия Михайлова",
+     "confidence": "низкая",
+     "odds": 2.4,
+     "odds_source": "Фонбет"
+    }
+   ]
+  },
+  {
+   "match": "МХК Динамо СПб — МХК Спартак",
+   "kickoff_msk": "19:00",
+   "slug": "2026-12-08-mxk-dinamo-spb-mxk-spartak-moskva",
+   "periods": [
+    {
+     "period": 1,
+     "pick": "ничья",
+     "confidence": "низкая",
+     "odds": 2.55,
+     "odds_source": "Фонбет"
+    },
+    {
+     "period": 2,
+     "pick": "П МХК Спартак",
+     "confidence": "низкая",
+     "odds": 2.7,
+     "odds_source": "Фонбет"
+    },
+    {
+     "period": 3,
+     "pick": "П МХК Спартак",
+     "confidence": "низкая",
+     "odds": 2.7,
+     "odds_source": "Фонбет"
+    }
+   ]
+  },
+  {
+   "match": "МХК Крылья Советов — Амурские Тигры",
+   "kickoff_msk": "19:00",
+   "slug": "2026-12-08-mxk-krylia-sovetov-amurskie-tigry",
+   "periods": [
+    {
+     "period": 1,
+     "pick": "П Амурские Тигры",
+     "confidence": "низкая",
+     "odds": 2.35,
+     "odds_source": "Фонбет"
+    },
+    {
+     "period": 2,
+     "pick": "П Амурские Тигры",
+     "confidence": "средняя",
+     "odds": 2.25,
+     "odds_source": "Фонбет"
+    },
+    {
+     "period": 3,
+     "pick": "П Амурские Тигры",
+     "confidence": "средняя",
+     "odds": 2.2,
+     "odds_source": "Фонбет"
+    }
+   ]
+  }
+ ],
+ "football_best": [
+  {
+   "league": "Лига чемпионов",
+   "match": "Наполи — Брюгге",
+   "home": "Наполи",
+   "away": "Брюгге",
+   "date": "2026-12-08",
+   "kickoff_msk": "23:00",
+   "pick": "П1",
+   "odds": 1.8,
+   "odds_source": "Фонбет",
+   "source_url": "https://sport.vbr.ru/events/football/2026-12-08-napoli-briugge/",
+   "reason": "Линия Фонбет: 1.80 / 4.30 / 3.85. Оценка — рынок без маржи, ~53% при 55.6% в кэфе. Лучший кэф — 1.82 (Марафон). Polymarket: 53.5% (спред 0.01, объём ~$2827) — на 2.1 п.п. ниже кэфа, противоречия нет, но и перевеса нет.",
+   "implied": 0.556,
+   "prob_est": 0.53,
+   "confidence_test": "fail: оценка ниже кэфа",
+   "coupon": false,
+   "result": "open",
+   "score": null,
+   "rule": "исход матча (90 минут)",
+   "halves": [
+    {
+     "half": 1,
+     "pick": "П Наполи",
+     "confidence": "средняя",
+     "odds": 2.3,
+     "odds_source": "Фонбет"
+    },
+    {
+     "half": 2,
+     "pick": "П Наполи",
+     "confidence": "средняя",
+     "odds": 2.05,
+     "odds_source": "Фонбет"
+    }
+   ],
+   "polymarket": {
+    "slug": "ucl-nap-bru-2026-12-08",
+    "prob": 0.535,
+    "spread": 0.01,
+    "volume": 2827,
+    "liquidity": 127020,
+    "gap_pp": -2.1,
+    "agree": false
+   }
+  },
+  {
+   "league": "Лига чемпионов",
+   "match": "Барселона — Манчестер Сити",
+   "home": "Барселона",
+   "away": "Манчестер Сити",
+   "date": "2026-12-08",
+   "kickoff_msk": "23:00",
+   "pick": "П1",
+   "odds": 1.95,
+   "odds_source": "Фонбет",
+   "source_url": "https://sport.vbr.ru/events/football/2026-12-08-barselona-mancester-siti/",
+   "reason": "Линия Фонбет: 1.95 / 4.40 / 3.40. Оценка — рынок без маржи, ~50% при 51.3% в кэфе. Лучший кэф — 1.99 (Марафон). Polymarket: 49.5% (спред 0.01, объём ~$118215) — на 1.8 п.п. ниже кэфа, противоречия нет, но и перевеса нет.",
+   "implied": 0.513,
+   "prob_est": 0.496,
+   "confidence_test": "fail: оценка ниже кэфа",
+   "coupon": false,
+   "result": "open",
+   "score": null,
+   "rule": "исход матча (90 минут)",
+   "halves": [
+    {
+     "half": 1,
+     "pick": "П Барселона",
+     "confidence": "низкая",
+     "odds": 2.35,
+     "odds_source": "Фонбет"
+    },
+    {
+     "half": 2,
+     "pick": "П Барселона",
+     "confidence": "средняя",
+     "odds": 2.13,
+     "odds_source": "Фонбет"
+    }
+   ],
+   "polymarket": {
+    "slug": "ucl-fcb-mnc-2026-12-08",
+    "prob": 0.495,
+    "spread": 0.01,
+    "volume": 118215,
+    "liquidity": 326841,
+    "gap_pp": -1.8,
+    "agree": false
+   }
+  },
+  {
+   "league": "Лига чемпионов",
+   "match": "Манчестер Юнайтед — РБ Лейпциг",
+   "home": "Манчестер Юнайтед",
+   "away": "РБ Лейпциг",
+   "date": "2026-12-08",
+   "kickoff_msk": "23:00",
+   "pick": "П1",
+   "odds": 1.97,
+   "odds_source": "Фонбет",
+   "source_url": "https://sport.vbr.ru/events/football/2026-12-08-mancester-iun-rb-leipcig/",
+   "reason": "Линия Фонбет: 1.97 / 4.20 / 3.30. Оценка — рынок без маржи, ~48% при 50.8% в кэфе. Лучший кэф — 1.99 (Марафон). Polymarket: 49.5% (спред 0.01, объём ~$38046) — на 1.3 п.п. ниже кэфа, противоречия нет, но и перевеса нет.",
+   "implied": 0.508,
+   "prob_est": 0.484,
+   "confidence_test": "fail: оценка ниже кэфа",
+   "coupon": false,
+   "result": "open",
+   "score": null,
+   "rule": "исход матча (90 минут)",
+   "halves": [
+    {
+     "half": 1,
+     "pick": "П Манчестер Юнайтед",
+     "confidence": "низкая",
+     "odds": 2.4,
+     "odds_source": "Фонбет"
+    },
+    {
+     "half": 2,
+     "pick": "П Манчестер Юнайтед",
+     "confidence": "средняя",
+     "odds": 2.2,
+     "odds_source": "Фонбет"
+    }
+   ],
+   "polymarket": {
+    "slug": "ucl-mnu-rbl-2026-12-08",
+    "prob": 0.495,
+    "spread": 0.01,
+    "volume": 38046,
+    "liquidity": 178667,
+    "gap_pp": -1.3,
+    "agree": false
+   }
+  }
+ ],
+ "norway": [
+  {
+   "league": "Лига чемпионов",
+   "match": "Викинг — Фейеноорд",
+   "home": "Викинг",
+   "away": "Фейеноорд",
+   "date": "2026-12-08",
+   "kickoff_msk": "20:45",
+   "pick": "П1",
+   "odds": 2.25,
+   "odds_source": "Фонбет",
+   "source_url": "https://sport.vbr.ru/events/football/2026-12-08-viking-fk-feienoord/",
+   "reason": "Линия Фонбет: 2.25 / 4.00 / 2.85. Оценка — рынок без маржи, ~42% при 44.4% в кэфе. Лучший кэф — 2.26 (Марафон). Polymarket: 42.5% (спред 0.01, объём ~$9297) — на 1.9 п.п. ниже кэфа, противоречия нет, но и перевеса нет.",
+   "implied": 0.444,
+   "prob_est": 0.425,
+   "confidence_test": "fail: оценка ниже кэфа",
+   "coupon": false,
+   "result": "open",
+   "score": null,
+   "rule": "исход матча (90 минут)",
+   "halves": [
+    {
+     "half": 1,
+     "pick": "ничья",
+     "confidence": "низкая",
+     "odds": 2.6,
+     "odds_source": "Фонбет"
+    },
+    {
+     "half": 2,
+     "pick": "П Викинг",
+     "confidence": "низкая",
+     "odds": 2.45,
+     "odds_source": "Фонбет"
+    }
+   ],
+   "polymarket": {
+    "slug": "ucl-vf-fey-2026-12-08",
+    "prob": 0.425,
+    "spread": 0.01,
+    "volume": 9297,
+    "liquidity": 133804,
+    "gap_pp": -1.9,
+    "agree": false
+   }
+  }
+ ],
+ "norway_note": "8.12 Элитсерия и OBOS не играют; норвежский блок — «Викинг» в Лиге чемпионов (справочно, не в купон).",
+ "khl_periods": [],
+ "nhl_periods": [
+  {
+   "match": "Вегас @ Монреаль",
+   "key": "VGK@MTL",
+   "kickoff_msk": "03:00 09.12",
+   "periods": [
+    {
+     "period": 1,
+     "pick": "П Вегас",
+     "confidence": "низкая",
+     "odds": 2.7,
+     "odds_source": "Фонбет"
+    },
+    {
+     "period": 2,
+     "pick": "П Вегас",
+     "confidence": "низкая",
+     "odds": 2.6,
+     "odds_source": "Фонбет"
+    },
+    {
+     "period": 3,
+     "pick": "П Вегас",
+     "confidence": "низкая",
+     "odds": 2.55,
+     "odds_source": "Фонбет"
+    }
+   ]
+  },
+  {
+   "match": "Анахайм @ Оттава",
+   "key": "ANA@OTT",
+   "kickoff_msk": "03:00 09.12",
+   "periods": [
+    {
+     "period": 1,
+     "pick": "П Оттава",
+     "confidence": "средняя",
+     "odds": 2.25,
+     "odds_source": "Фонбет"
+    },
+    {
+     "period": 2,
+     "pick": "П Оттава",
+     "confidence": "средняя",
+     "odds": 2.13,
+     "odds_source": "Фонбет"
+    },
+    {
+     "period": 3,
+     "pick": "П Оттава",
+     "confidence": "средняя",
+     "odds": 2.07,
+     "odds_source": "Фонбет"
+    }
+   ]
+  },
+  {
+   "match": "Бостон @ Флорида",
+   "key": "BOS@FLA",
+   "kickoff_msk": "03:00 09.12",
+   "periods": [
+    {
+     "period": 1,
+     "pick": "П Флорида",
+     "confidence": "низкая",
+     "odds": 2.5,
+     "odds_source": "Фонбет"
+    },
+    {
+     "period": 2,
+     "pick": "П Флорида",
+     "confidence": "низкая",
+     "odds": 2.4,
+     "odds_source": "Фонбет"
+    },
+    {
+     "period": 3,
+     "pick": "П Флорида",
+     "confidence": "средняя",
+     "odds": 2.3,
+     "odds_source": "Фонбет"
+    }
+   ]
+  },
+  {
+   "match": "Рейнджерс @ Каролина",
+   "key": "NYR@CAR",
+   "kickoff_msk": "03:00 09.12",
+   "periods": [
+    {
+     "period": 1,
+     "pick": "П Каролина",
+     "confidence": "средняя",
+     "odds": 2.0,
+     "odds_source": "Фонбет"
+    },
+    {
+     "period": 2,
+     "pick": "П Каролина",
+     "confidence": "средняя",
+     "odds": 1.9,
+     "odds_source": "Фонбет"
+    },
+    {
+     "period": 3,
+     "pick": "П Каролина",
+     "confidence": "средняя",
+     "odds": 1.85,
+     "odds_source": "Фонбет"
+    }
+   ]
+  },
+  {
+   "match": "Филадельфия @ Виннипег",
+   "key": "PHI@WPG",
+   "kickoff_msk": "03:00 09.12",
+   "periods": [
+    {
+     "period": 1,
+     "pick": "П Виннипег",
+     "confidence": "низкая",
+     "odds": 2.55,
+     "odds_source": "Фонбет"
+    },
+    {
+     "period": 2,
+     "pick": "П Виннипег",
+     "confidence": "низкая",
+     "odds": 2.45,
+     "odds_source": "Фонбет"
+    },
+    {
+     "period": 3,
+     "pick": "П Виннипег",
+     "confidence": "низкая",
+     "odds": 2.4,
+     "odds_source": "Фонбет"
+    }
+   ]
+  },
+  {
+   "match": "Чикаго @ Питтсбург",
+   "key": "CHI@PIT",
+   "kickoff_msk": "03:30 09.12",
+   "periods": [
+    {
+     "period": 1,
+     "pick": "П Питтсбург",
+     "confidence": "средняя",
+     "odds": 2.2,
+     "odds_source": "Фонбет"
+    },
+    {
+     "period": 2,
+     "pick": "П Питтсбург",
+     "confidence": "средняя",
+     "odds": 2.12,
+     "odds_source": "Фонбет"
+    },
+    {
+     "period": 3,
+     "pick": "П Питтсбург",
+     "confidence": "средняя",
+     "odds": 2.05,
+     "odds_source": "Фонбет"
+    }
+   ]
+  },
+  {
+   "match": "Колорадо @ Сент-Луис",
+   "key": "COL@STL",
+   "kickoff_msk": "04:00 09.12",
+   "periods": [
+    {
+     "period": 1,
+     "pick": "П Сент-Луис",
+     "confidence": "низкая",
+     "odds": 2.7,
+     "odds_source": "Фонбет"
+    },
+    {
+     "period": 2,
+     "pick": "П Сент-Луис",
+     "confidence": "низкая",
+     "odds": 2.55,
+     "odds_source": "Фонбет"
+    },
+    {
+     "period": 3,
+     "pick": "П Сент-Луис",
+     "confidence": "низкая",
+     "odds": 2.5,
+     "odds_source": "Фонбет"
+    }
+   ]
+  },
+  {
+   "match": "Нэшвилл @ Калгари",
+   "key": "NSH@CGY",
+   "kickoff_msk": "04:00 09.12",
+   "periods": [
+    {
+     "period": 1,
+     "pick": "П Нэшвилл",
+     "confidence": "низкая",
+     "odds": 2.55,
+     "odds_source": "Фонбет"
+    },
+    {
+     "period": 2,
+     "pick": "П Нэшвилл",
+     "confidence": "низкая",
+     "odds": 2.45,
+     "odds_source": "Фонбет"
+    },
+    {
+     "period": 3,
+     "pick": "П Нэшвилл",
+     "confidence": "низкая",
+     "odds": 2.35,
+     "odds_source": "Фонбет"
+    }
+   ]
+  },
+  {
+   "match": "Эдмонтон @ Миннесота",
+   "key": "EDM@MIN",
+   "kickoff_msk": "04:00 09.12",
+   "periods": [
+    {
+     "period": 1,
+     "pick": "П Миннесота",
+     "confidence": "низкая",
+     "odds": 2.45,
+     "odds_source": "Фонбет"
+    },
+    {
+     "period": 2,
+     "pick": "П Миннесота",
+     "confidence": "низкая",
+     "odds": 2.35,
+     "odds_source": "Фонбет"
+    },
+    {
+     "period": 3,
+     "pick": "П Миннесота",
+     "confidence": "средняя",
+     "odds": 2.25,
+     "odds_source": "Фонбет"
+    }
+   ]
+  },
+  {
+   "match": "Сиэтл @ Сан-Хосе",
+   "key": "SEA@SJS",
+   "kickoff_msk": "06:00 09.12",
+   "periods": [
+    {
+     "period": 1,
+     "pick": "П Сан-Хосе",
+     "confidence": "низкая",
+     "odds": 2.6,
+     "odds_source": "Фонбет"
+    },
+    {
+     "period": 2,
+     "pick": "П Сан-Хосе",
+     "confidence": "низкая",
+     "odds": 2.5,
+     "odds_source": "Фонбет"
+    },
+    {
+     "period": 3,
+     "pick": "П Сан-Хосе",
+     "confidence": "низкая",
+     "odds": 2.4,
+     "odds_source": "Фонбет"
+    }
+   ]
+  }
+ ],
+ "del_periods": [
+  {
+   "match": "Ингольштадт — Швеннинген",
+   "kickoff_msk": "21:30",
+   "periods": [
+    {
+     "period": 1,
+     "pick": "П Ингольштадт",
+     "confidence": "средняя",
+     "odds": 2.25,
+     "odds_source": "Фонбет"
+    },
+    {
+     "period": 2,
+     "pick": "П Ингольштадт",
+     "confidence": "средняя",
+     "odds": 2.15,
+     "odds_source": "Фонбет"
+    },
+    {
+     "period": 3,
+     "pick": "П Ингольштадт",
+     "confidence": "средняя",
+     "odds": 2.1,
+     "odds_source": "Фонбет"
+    }
+   ]
+  },
+  {
+   "match": "Кёльн — Крефельд",
+   "kickoff_msk": "21:30",
+   "periods": [
+    {
+     "period": 1,
+     "pick": "П Кёльн",
+     "confidence": "средняя",
+     "odds": 1.9,
+     "odds_source": "Фонбет"
+    },
+    {
+     "period": 2,
+     "pick": "П Кёльн",
+     "confidence": "средняя",
+     "odds": 1.8,
+     "odds_source": "Фонбет"
+    },
+    {
+     "period": 3,
+     "pick": "П Кёльн",
+     "confidence": "средняя",
+     "odds": 1.73,
+     "odds_source": "Фонбет"
+    }
+   ]
+  },
+  {
+   "match": "Штраубинг — Нюрнберг",
+   "kickoff_msk": "21:30",
+   "periods": [
+    {
+     "period": 1,
+     "pick": "П Штраубинг",
+     "confidence": "низкая",
+     "odds": 2.35,
+     "odds_source": "Фонбет"
+    },
+    {
+     "period": 2,
+     "pick": "П Штраубинг",
+     "confidence": "средняя",
+     "odds": 2.25,
+     "odds_source": "Фонбет"
+    },
+    {
+     "period": 3,
+     "pick": "П Штраубинг",
+     "confidence": "средняя",
+     "odds": 2.15,
+     "odds_source": "Фонбет"
+    }
+   ]
+  },
+  {
+   "match": "Бремерхафен — Вольфсбург",
+   "kickoff_msk": "21:30",
+   "periods": [
+    {
+     "period": 1,
+     "pick": "ничья",
+     "confidence": "низкая",
+     "odds": null,
+     "odds_source": null
+    },
+    {
+     "period": 2,
+     "pick": "ничья",
+     "confidence": "низкая",
+     "odds": null,
+     "odds_source": null
+    },
+    {
+     "period": 3,
+     "pick": "ничья",
+     "confidence": "низкая",
+     "odds": null,
+     "odds_source": null
+    }
+   ]
+  }
+ ],
+ "khl_index": {
+  "source": "maxkhl.ru — /games: ошибка сертификата, без проверки 404; матчей КХЛ 8.12 нет (пауза до 15.12)",
+  "matches": []
+ },
+ "khl_polymarket": {},
+ "nhl_polymarket": {
+  "VGK@MTL": {
+   "slug": "nhl-las-mon-2026-12-08",
+   "away": "Вегас",
+   "home": "Монреаль",
+   "prob_away": 0.505,
+   "prob_home": 0.495,
+   "spread": 0.01,
+   "volume": 819,
+   "liquidity": 65423
+  },
+  "ANA@OTT": {
+   "slug": "nhl-ana-ott-2026-12-08",
+   "away": "Анахайм",
+   "home": "Оттава",
+   "prob_away": 0.365,
+   "prob_home": 0.635,
+   "spread": 0.01,
+   "volume": 4667,
+   "liquidity": 68029
+  },
+  "BOS@FLA": {
+   "slug": "nhl-bos-fla-2026-12-08",
+   "away": "Бостон",
+   "home": "Флорида",
+   "prob_away": 0.415,
+   "prob_home": 0.585,
+   "spread": 0.01,
+   "volume": 1881,
+   "liquidity": 73491
+  },
+  "NYR@CAR": {
+   "slug": "nhl-nyr-car-2026-12-08",
+   "away": "Рейнджерс",
+   "home": "Каролина",
+   "prob_away": 0.255,
+   "prob_home": 0.745,
+   "spread": 0.01,
+   "volume": 8852,
+   "liquidity": 43196
+  },
+  "PHI@WPG": {
+   "slug": "nhl-phi-wpg-2026-12-08",
+   "away": "Филадельфия",
+   "home": "Виннипег",
+   "prob_away": 0.435,
+   "prob_home": 0.565,
+   "spread": 0.01,
+   "volume": 3713,
+   "liquidity": 59476
+  },
+  "CHI@PIT": {
+   "slug": "nhl-chi-pit-2026-12-08",
+   "away": "Чикаго",
+   "home": "Питтсбург",
+   "prob_away": 0.355,
+   "prob_home": 0.645,
+   "spread": 0.01,
+   "volume": 9825,
+   "liquidity": 62522
+  },
+  "COL@STL": {
+   "slug": "nhl-col-stl-2026-12-08",
+   "away": "Колорадо",
+   "home": "Сент-Луис",
+   "prob_away": 0.515,
+   "prob_home": 0.485,
+   "spread": 0.01,
+   "volume": 979,
+   "liquidity": 62719
+  },
+  "NSH@CGY": {
+   "slug": "nhl-nsh-cal-2026-12-08",
+   "away": "Нэшвилл",
+   "home": "Калгари",
+   "prob_away": 0.575,
+   "prob_home": 0.425,
+   "spread": 0.01,
+   "volume": 1122,
+   "liquidity": 56264
+  },
+  "EDM@MIN": {
+   "slug": "nhl-edm-min-2026-12-08",
+   "away": "Эдмонтон",
+   "home": "Миннесота",
+   "prob_away": 0.415,
+   "prob_home": 0.585,
+   "spread": 0.01,
+   "volume": 5793,
+   "liquidity": 78077
+  },
+  "SEA@SJS": {
+   "slug": "nhl-sea-sj-2026-12-08",
+   "away": "Сиэтл",
+   "home": "Сан-Хосе",
+   "prob_away": 0.455,
+   "prob_home": 0.545,
+   "spread": 0.01,
+   "volume": 644,
+   "liquidity": 53498
+  }
+ },
+ "del_polymarket": {
+  "Ингольштадт — Швеннинген": {
+   "slug": "dehl-erc-sch-2026-12-08",
+   "prob_home": 0.635,
+   "spread": 0.05,
+   "volume": 0,
+   "liquidity": 769
+  },
+  "Кёльн — Крефельд": {
+   "slug": "dehl-koe-kre-2026-12-08",
+   "prob_home": 0.79,
+   "spread": 0.02,
+   "volume": 132,
+   "liquidity": 760
+  },
+  "Штраубинг — Нюрнберг": {
+   "slug": "dehl-str-nur-2026-12-08",
+   "prob_home": 0.61,
+   "spread": 0.02,
+   "volume": 0,
+   "liquidity": 726
+  },
+  "Бремерхафен — Вольфсбург": {
+   "slug": "dehl-bre-gri-2026-12-08",
+   "prob_home": 0.72,
+   "spread": 0.06,
+   "volume": 0,
+   "liquidity": 734
+  }
+ },
+ "polymarket_coupon": {
+  "pass": {
+   "VGK@MTL": {
+    "team": "Вегас",
+    "odds": 2.45,
+    "implied": 0.408,
+    "pm_ml": 0.505,
+    "pm_reg_est": 0.387,
+    "volume": 819
+   },
+   "ANA@OTT": {
+    "team": "Оттава",
+    "odds": 1.85,
+    "implied": 0.541,
+    "pm_ml": 0.635,
+    "pm_reg_est": 0.525,
+    "volume": 4667
+   },
+   "BOS@FLA": {
+    "team": "Бостон",
+    "odds": 2.95,
+    "implied": 0.339,
+    "pm_ml": 0.415,
+    "pm_reg_est": 0.298,
+    "volume": 1881
+   },
+   "NYR@CAR": {
+    "team": "Каролина",
+    "odds": 1.6,
+    "implied": 0.625,
+    "pm_ml": 0.745,
+    "pm_reg_est": 0.641,
+    "volume": 8852
+   },
+   "PHI@WPG": {
+    "team": "Виннипег",
+    "odds": 2.25,
+    "implied": 0.444,
+    "pm_ml": 0.565,
+    "pm_reg_est": 0.444,
+    "volume": 3713
+   },
+   "COL@STL": {
+    "team": "Колорадо",
+    "odds": 2.55,
+    "implied": 0.392,
+    "pm_ml": 0.515,
+    "pm_reg_est": 0.4,
+    "volume": 979
+   },
+   "EDM@MIN": {
+    "team": "Миннесота",
+    "odds": 2.08,
+    "implied": 0.481,
+    "pm_ml": 0.585,
+    "pm_reg_est": 0.469,
+    "volume": 5793
+   },
+   "SEA@SJS": {
+    "team": "Сиэтл",
+    "odds": 2.7,
+    "implied": 0.37,
+    "pm_ml": 0.455,
+    "pm_reg_est": 0.338,
+    "volume": 644
+   }
+  },
+  "S1": {
+   "team": "Питтсбург",
+   "prob": 0.645,
+   "reg_est": 0.532,
+   "spread": 0.01,
+   "volume": 9825,
+   "liquidity": 62522,
+   "implied": 0.541,
+   "est": 0.56,
+   "slug": "nhl-chi-pit-2026-12-08",
+   "agree": true,
+   "thin": false,
+   "note": "рынок с ОТ; ставка «основное время»: вероятность в кэфе (54.1%) ниже PM (64.5%); оценка PM на 60 минут ≈53.2%"
+  },
+  "S2": {
+   "team": "Нэшвилл",
+   "prob": 0.575,
+   "reg_est": 0.458,
+   "spread": 0.01,
+   "volume": 1122,
+   "liquidity": 56264,
+   "implied": 0.455,
+   "est": 0.49,
+   "slug": "nhl-nsh-cal-2026-12-08",
+   "agree": true,
+   "thin": false,
+   "note": "рынок с ОТ; ставка «основное время»: вероятность в кэфе (45.5%) ниже PM (57.5%); оценка PM на 60 минут ≈45.8%"
+  }
+ }
+}
