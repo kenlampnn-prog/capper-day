@@ -729,7 +729,11 @@
   "Висла Плоцк": "logos/fb/wisla_plock.png",
   "Шлёнск": "logos/fb/slask.png",
   "Шлёнск Вроцлав": "logos/fb/slask.png",
-  "Шленск Вроцлав": "logos/fb/slask.png"
+  "Шленск Вроцлав": "logos/fb/slask.png",
+  "Палермо": "logos/fb/palermo.png",
+  "Palermo": "logos/fb/palermo.png",
+  "Кремонезе": "logos/fb/cremonese.png",
+  "Cremonese": "logos/fb/cremonese.png"
  },
  "files": {
   "logos/khl/lokomotiv.png": {
@@ -2166,6 +2170,14 @@
   "logos/fb/slask.png": {
    "league": "fb",
    "name": "Шлёнск Вроцлав"
+  },
+  "logos/fb/palermo.png": {
+   "league": "fb",
+   "name": "Палермо"
+  },
+  "logos/fb/cremonese.png": {
+   "league": "fb",
+   "name": "Кремонезе"
   }
  }
 }
