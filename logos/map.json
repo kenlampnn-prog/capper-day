@@ -733,7 +733,11 @@
   "Палермо": "logos/fb/palermo.png",
   "Palermo": "logos/fb/palermo.png",
   "Кремонезе": "logos/fb/cremonese.png",
-  "Cremonese": "logos/fb/cremonese.png"
+  "Cremonese": "logos/fb/cremonese.png",
+  "Брага": "logos/fb/braga.png",
+  "Динамо Загреб": "logos/fb/dinamo_zagreb.png",
+  "Левски": "logos/fb/levski.png",
+  "Панатинаикос": "logos/fb/panathinaikos.png"
  },
  "files": {
   "logos/khl/lokomotiv.png": {
@@ -2178,6 +2182,26 @@
   "logos/fb/cremonese.png": {
    "league": "fb",
    "name": "Кремонезе"
+  },
+  "logos/fb/braga.png": {
+   "league": "fb",
+   "name": "Брага",
+   "source": "en.wikipedia.org Special:FilePath/S.C. Braga logo.svg"
+  },
+  "logos/fb/dinamo_zagreb.png": {
+   "league": "fb",
+   "name": "Динамо Загреб",
+   "source": "en.wikipedia.org Special:FilePath/Logo GNK Dinamo Zagreb (2019).svg"
+  },
+  "logos/fb/levski.png": {
+   "league": "fb",
+   "name": "Левски",
+   "source": "en.wikipedia.org Special:FilePath/Levski Sofia crest (2026).svg"
+  },
+  "logos/fb/panathinaikos.png": {
+   "league": "fb",
+   "name": "Панатинаикос",
+   "source": "en.wikipedia.org Special:FilePath/Panathinaikos F.C. logo.svg"
   }
  }
 }
