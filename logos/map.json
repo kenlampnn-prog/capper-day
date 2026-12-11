@@ -737,7 +737,14 @@
   "Брага": "logos/fb/braga.png",
   "Динамо Загреб": "logos/fb/dinamo_zagreb.png",
   "Левски": "logos/fb/levski.png",
-  "Панатинаикос": "logos/fb/panathinaikos.png"
+  "Панатинаикос": "logos/fb/panathinaikos.png",
+  "Осер": "logos/fb/auxerre.png",
+  "Магдебург": "logos/fb/magdeburg.png",
+  "Нюрнберг (футбол)": "logos/fb/nuernberg_fc.png",
+  "Легия": "logos/fb/legia.png",
+  "Легия Варшава": "logos/fb/legia.png",
+  "Погонь": "logos/fb/pogon.png",
+  "Погонь Щецин": "logos/fb/pogon.png"
  },
  "files": {
   "logos/khl/lokomotiv.png": {

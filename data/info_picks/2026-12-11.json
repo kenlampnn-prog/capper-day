@@ -1,0 +1,614 @@
+{
+ "date": "2026-12-11",
+ "note": "Информационные прогнозы: не в купоне и не в банке. Грейдить на следующий день. Купон 11.12 — без ставок. КХЛ — пауза до 15.12; Элитсерия/OBOS не играют.",
+ "mhl": [
+  {
+   "match": "Красная Машина Атлант — СКА-Академия",
+   "home": "Красная Машина Атлант",
+   "away": "СКА-Академия",
+   "kickoff_msk": "19:00",
+   "pick": "П1 (осн.)",
+   "odds": 1.8,
+   "odds_source": "Фонбет",
+   "source_url": "https://sport.vbr.ru/events/hockey/2026-12-11-krasnaia-masina-atlant-ska-akademiya/",
+   "result": "open",
+   "score": null,
+   "polymarket": null
+  }
+ ],
+ "mhl_periods": [
+  {
+   "match": "Локо — Тайфун",
+   "slug": "2026-12-11-loko-taifun-vladivostok",
+   "kickoff_msk": "18:30",
+   "periods": [
+    {
+     "period": 1,
+     "pick": "П Локо",
+     "confidence": "средняя",
+     "odds": 1.57,
+     "odds_source": "Фонбет"
+    },
+    {
+     "period": 2,
+     "pick": "П Локо",
+     "confidence": "средняя",
+     "odds": 1.48,
+     "odds_source": "Фонбет"
+    },
+    {
+     "period": 3,
+     "pick": "П Локо",
+     "confidence": "средняя",
+     "odds": 1.47,
+     "odds_source": "Фонбет"
+    }
+   ]
+  },
+  {
+   "match": "Красная Машина Атлант — СКА-Академия",
+   "slug": "2026-12-11-krasnaia-masina-atlant-ska-akademiya",
+   "kickoff_msk": "19:00",
+   "periods": [
+    {
+     "period": 1,
+     "pick": "ничья",
+     "confidence": "низкая",
+     "odds": null,
+     "odds_source": null
+    },
+    {
+     "period": 2,
+     "pick": "ничья",
+     "confidence": "низкая",
+     "odds": null,
+     "odds_source": null
+    },
+    {
+     "period": 3,
+     "pick": "ничья",
+     "confidence": "низкая",
+     "odds": null,
+     "odds_source": null
+    }
+   ]
+  }
+ ],
+ "football_best": [
+  {
+   "league": "Ла Лига",
+   "match": "Эльче — Севилья",
+   "home": "Эльче",
+   "away": "Севилья",
+   "date": "2026-12-11",
+   "kickoff_msk": "23:00",
+   "pick": "П2",
+   "odds": 1.93,
+   "odds_source": "Фонбет",
+   "source_url": "https://sport.vbr.ru/events/football/2026-12-11-elce-sevilia/",
+   "reason": "Инфо-пик: П2 — 1.93 (Фонбет). Фаворит линии. Линия Фонбет: 4.00 / 3.60 / 1.93. Оценка — рынок без маржи, ~50% при 51.8% в кэфе. Polymarket: 49.5% (спред 0.01, объём ~$16192) — на 2.3 п.п. ниже кэфа, противоречия нет, но и перевеса нет. Таймы: 1-й тайм: ничья (средняя, 2.25 Фонбет); 2-й тайм: П Севилья (средняя, 2.30 Фонбет). Не в купоне. (Выберу.Спорт, Polymarket)",
+   "implied": 0.518,
+   "prob_est": 0.495,
+   "confidence_test": "инфо: справочный фаворит",
+   "coupon": false,
+   "result": "open",
+   "score": null,
+   "halves": [
+    {
+     "half": 1,
+     "pick": "ничья",
+     "confidence": "средняя",
+     "odds": 2.25,
+     "odds_source": "Фонбет"
+    },
+    {
+     "half": 2,
+     "pick": "П Севилья",
+     "confidence": "средняя",
+     "odds": 2.3,
+     "odds_source": "Фонбет"
+    }
+   ],
+   "polymarket": {
+    "slug": "lal-elc-sev-2026-12-11",
+    "prob": 0.495,
+    "spread": 0.01,
+    "volume": 16192,
+    "liquidity": 103942
+   }
+  },
+  {
+   "league": "Лига 1",
+   "match": "Осер — Тулуза",
+   "home": "Осер",
+   "away": "Тулуза",
+   "date": "2026-12-11",
+   "kickoff_msk": "22:45",
+   "pick": "П2",
+   "odds": 1.85,
+   "odds_source": "Фонбет",
+   "source_url": "https://sport.vbr.ru/events/football/2026-12-11-oser-tuluza/",
+   "reason": "Инфо-пик: П2 — 1.85 (Фонбет). Фаворит линии. Линия Фонбет: 4.10 / 3.75 / 1.85. Оценка — рынок без маржи, ~51% при 54.1% в кэфе. Polymarket: 51.5% (спред 0.01, объём ~$794) — на 2.6 п.п. ниже кэфа, противоречия нет, но и перевеса нет. Таймы: 1-й тайм: ничья (средняя, 2.30 Фонбет); 2-й тайм: П Тулуза (средняя, 2.15 Фонбет). Не в купоне. (Выберу.Спорт, Polymarket)",
+   "implied": 0.541,
+   "prob_est": 0.514,
+   "confidence_test": "инфо: справочный фаворит",
+   "coupon": false,
+   "result": "open",
+   "score": null,
+   "halves": [
+    {
+     "half": 1,
+     "pick": "ничья",
+     "confidence": "средняя",
+     "odds": 2.3,
+     "odds_source": "Фонбет"
+    },
+    {
+     "half": 2,
+     "pick": "П Тулуза",
+     "confidence": "средняя",
+     "odds": 2.15,
+     "odds_source": "Фонбет"
+    }
+   ],
+   "polymarket": {
+    "slug": "fl1-aja-tou-2026-12-11",
+    "prob": 0.515,
+    "spread": 0.01,
+    "volume": 794,
+    "liquidity": 106077
+   }
+  },
+  {
+   "league": "2-я Бундеслига",
+   "match": "Магдебург — Нюрнберг",
+   "home": "Магдебург",
+   "away": "Нюрнберг",
+   "date": "2026-12-11",
+   "kickoff_msk": "20:30",
+   "pick": "П1",
+   "odds": 1.8,
+   "odds_source": "Фонбет",
+   "source_url": "https://sport.vbr.ru/events/football/2026-12-11-magdeburg-niurnberg/",
+   "reason": "Инфо-пик: П1 — 1.80 (Фонбет). Фаворит линии. Линия Фонбет: 1.80 / 4.00 / 3.75. Оценка — рынок без маржи, ~52% при 55.6% в кэфе. Polymarket: 53.5% (спред 0.01, объём ~$10575) — на 2.1 п.п. ниже кэфа, противоречия нет, но и перевеса нет. Таймы: 1-й тайм: П Магдебург (средняя, 2.25 Фонбет); 2-й тайм: П Магдебург (средняя, 2.10 Фонбет). Не в купоне. (Выберу.Спорт, Polymarket)",
+   "implied": 0.556,
+   "prob_est": 0.518,
+   "confidence_test": "инфо: справочный фаворит",
+   "coupon": false,
+   "result": "open",
+   "score": null,
+   "halves": [
+    {
+     "half": 1,
+     "pick": "П Магдебург",
+     "confidence": "средняя",
+     "odds": 2.25,
+     "odds_source": "Фонбет"
+    },
+    {
+     "half": 2,
+     "pick": "П Магдебург",
+     "confidence": "средняя",
+     "odds": 2.1,
+     "odds_source": "Фонбет"
+    }
+   ],
+   "polymarket": {
+    "slug": "bl2-fcm-fcn-2026-12-11",
+    "prob": 0.535,
+    "spread": 0.01,
+    "volume": 10575,
+    "liquidity": 10831
+   }
+  },
+  {
+   "league": "Экстракласа",
+   "match": "Легия — Погонь",
+   "home": "Легия",
+   "away": "Погонь",
+   "date": "2026-12-11",
+   "kickoff_msk": "22:30",
+   "pick": "П1",
+   "odds": 1.82,
+   "odds_source": "Фонбет",
+   "source_url": "https://sport.vbr.ru/events/football/2026-12-11-legiia-varsava-pogon-shhecin/",
+   "reason": "Инфо-пик: П1 — 1.82 (Фонбет). Фаворит линии. Линия Фонбет: 1.82 / 3.65 / 4.10. Оценка — рынок без маржи, ~51% при 54.9% в кэфе. Polymarket: 49.5% (спред 0.01, объём ~$16) — на 5.4 п.п. ниже кэфа, противоречия нет, но и перевеса нет. Объём маленький — сверка слабая. Таймы: 1-й тайм: ничья (средняя, 2.20 Фонбет); 2-й тайм: П Легия (средняя, 2.15 Фонбет). Не в купоне. (Выберу.Спорт, Polymarket)",
+   "implied": 0.549,
+   "prob_est": 0.515,
+   "confidence_test": "инфо: справочный фаворит",
+   "coupon": false,
+   "result": "open",
+   "score": null,
+   "halves": [
+    {
+     "half": 1,
+     "pick": "ничья",
+     "confidence": "средняя",
+     "odds": 2.2,
+     "odds_source": "Фонбет"
+    },
+    {
+     "half": 2,
+     "pick": "П Легия",
+     "confidence": "средняя",
+     "odds": 2.15,
+     "odds_source": "Фонбет"
+    }
+   ],
+   "polymarket": {
+    "slug": "pol-leg-psz-2026-12-11",
+    "prob": 0.495,
+    "spread": 0.01,
+    "volume": 16,
+    "liquidity": 8807
+   }
+  }
+ ],
+ "norway": [],
+ "norway_note": "11.12 Элитсерия и OBOS не играют (последний тур Элитсерии — 13.12, стыки OBOS — 17 и 21.12); норвежских клубов в еврокубках сегодня нет.",
+ "khl_periods": [],
+ "nhl_periods": [
+  {
+   "match": "Рейнджерс @ Детройт",
+   "key": "NYR@DET",
+   "kickoff_msk": "03:00 12.12",
+   "periods": [
+    {
+     "period": 1,
+     "pick": "П Детройт",
+     "confidence": "низкая",
+     "odds": 2.75,
+     "odds_source": "Фонбет"
+    },
+    {
+     "period": 2,
+     "pick": "П Детройт",
+     "confidence": "низкая",
+     "odds": 2.65,
+     "odds_source": "Фонбет"
+    },
+    {
+     "period": 3,
+     "pick": "П Детройт",
+     "confidence": "низкая",
+     "odds": 2.55,
+     "odds_source": "Фонбет"
+    }
+   ]
+  },
+  {
+   "match": "Калгари @ Филадельфия",
+   "key": "CGY@PHI",
+   "kickoff_msk": "03:00 12.12",
+   "periods": [
+    {
+     "period": 1,
+     "pick": "П Филадельфия",
+     "confidence": "низкая",
+     "odds": 2.35,
+     "odds_source": "Фонбет"
+    },
+    {
+     "period": 2,
+     "pick": "П Филадельфия",
+     "confidence": "средняя",
+     "odds": 2.2,
+     "odds_source": "Фонбет"
+    },
+    {
+     "period": 3,
+     "pick": "П Филадельфия",
+     "confidence": "средняя",
+     "odds": 2.15,
+     "odds_source": "Фонбет"
+    }
+   ]
+  },
+  {
+   "match": "Айлендерс @ Каролина",
+   "key": "NYI@CAR",
+   "kickoff_msk": "03:00 12.12",
+   "periods": [
+    {
+     "period": 1,
+     "pick": "П Каролина",
+     "confidence": "средняя",
+     "odds": 1.75,
+     "odds_source": "Фонбет"
+    },
+    {
+     "period": 2,
+     "pick": "П Каролина",
+     "confidence": "средняя",
+     "odds": 1.65,
+     "odds_source": "Фонбет"
+    },
+    {
+     "period": 3,
+     "pick": "П Каролина",
+     "confidence": "средняя",
+     "odds": 1.6,
+     "odds_source": "Фонбет"
+    }
+   ]
+  },
+  {
+   "match": "Лос-Анджелес @ Сан-Хосе",
+   "key": "LAK@SJS",
+   "kickoff_msk": "06:00 12.12",
+   "periods": [
+    {
+     "period": 1,
+     "pick": "ничья",
+     "confidence": "низкая",
+     "odds": null,
+     "odds_source": null
+    },
+    {
+     "period": 2,
+     "pick": "ничья",
+     "confidence": "низкая",
+     "odds": null,
+     "odds_source": null
+    },
+    {
+     "period": 3,
+     "pick": "ничья",
+     "confidence": "низкая",
+     "odds": null,
+     "odds_source": null
+    }
+   ]
+  }
+ ],
+ "del_periods": [
+  {
+   "match": "Кёльн — Аугсбург",
+   "slug": "2026-12-11-kelner-xaie-augsburg",
+   "kickoff_msk": "21:30",
+   "periods": [
+    {
+     "period": 1,
+     "pick": "ничья",
+     "confidence": "низкая",
+     "odds": null,
+     "odds_source": null
+    },
+    {
+     "period": 2,
+     "pick": "ничья",
+     "confidence": "низкая",
+     "odds": null,
+     "odds_source": null
+    },
+    {
+     "period": 3,
+     "pick": "ничья",
+     "confidence": "низкая",
+     "odds": null,
+     "odds_source": null
+    }
+   ]
+  },
+  {
+   "match": "Крефельд — Лёвен Франкфурт",
+   "slug": "2026-12-11-krefeld-leven-frankfurt",
+   "kickoff_msk": "21:30",
+   "periods": [
+    {
+     "period": 1,
+     "pick": "ничья",
+     "confidence": "низкая",
+     "odds": null,
+     "odds_source": null
+    },
+    {
+     "period": 2,
+     "pick": "ничья",
+     "confidence": "низкая",
+     "odds": null,
+     "odds_source": null
+    },
+    {
+     "period": 3,
+     "pick": "ничья",
+     "confidence": "низкая",
+     "odds": null,
+     "odds_source": null
+    }
+   ]
+  },
+  {
+   "match": "Швеннинген — Мангейм",
+   "slug": "2026-12-11-svenninger-adler-mangeim",
+   "kickoff_msk": "21:30",
+   "periods": [
+    {
+     "period": 1,
+     "pick": "ничья",
+     "confidence": "низкая",
+     "odds": null,
+     "odds_source": null
+    },
+    {
+     "period": 2,
+     "pick": "ничья",
+     "confidence": "низкая",
+     "odds": null,
+     "odds_source": null
+    },
+    {
+     "period": 3,
+     "pick": "ничья",
+     "confidence": "низкая",
+     "odds": null,
+     "odds_source": null
+    }
+   ]
+  },
+  {
+   "match": "Вольфсбург — Штраубинг",
+   "slug": "2026-12-11-volfsburg-straubing",
+   "kickoff_msk": "21:30",
+   "periods": [
+    {
+     "period": 1,
+     "pick": "ничья",
+     "confidence": "низкая",
+     "odds": null,
+     "odds_source": null
+    },
+    {
+     "period": 2,
+     "pick": "ничья",
+     "confidence": "низкая",
+     "odds": null,
+     "odds_source": null
+    },
+    {
+     "period": 3,
+     "pick": "ничья",
+     "confidence": "низкая",
+     "odds": null,
+     "odds_source": null
+    }
+   ]
+  },
+  {
+   "match": "Изерлон — Бремерхафен",
+   "slug": "2026-12-11-izerlon-fistaun-pingvinz-bremerxafen",
+   "kickoff_msk": "21:30",
+   "periods": [
+    {
+     "period": 1,
+     "pick": "ничья",
+     "confidence": "низкая",
+     "odds": null,
+     "odds_source": null
+    },
+    {
+     "period": 2,
+     "pick": "ничья",
+     "confidence": "низкая",
+     "odds": null,
+     "odds_source": null
+    },
+    {
+     "period": 3,
+     "pick": "ничья",
+     "confidence": "низкая",
+     "odds": null,
+     "odds_source": null
+    }
+   ]
+  },
+  {
+   "match": "Мюнхен — Айсберен",
+   "slug": "2026-12-11-red-bull-miunxen-aisberen-berlin",
+   "kickoff_msk": "21:30",
+   "periods": [
+    {
+     "period": 1,
+     "pick": "ничья",
+     "confidence": "низкая",
+     "odds": null,
+     "odds_source": null
+    },
+    {
+     "period": 2,
+     "pick": "ничья",
+     "confidence": "низкая",
+     "odds": null,
+     "odds_source": null
+    },
+    {
+     "period": 3,
+     "pick": "ничья",
+     "confidence": "низкая",
+     "odds": null,
+     "odds_source": null
+    }
+   ]
+  }
+ ],
+ "khl_index": {
+  "source": "maxkhl.ru — /games: ошибка сертификата, без проверки 404, http — пустой ответ; матчей КХЛ 11.12 нет (пауза до 15.12)",
+  "matches": []
+ },
+ "khl_polymarket": {},
+ "nhl_polymarket": {
+  "NYR@DET": {
+   "slug": "nhl-nyr-det-2026-12-11",
+   "away": "Рейнджерс",
+   "home": "Детройт",
+   "prob_away": 0.485,
+   "prob_home": 0.515,
+   "spread": 0.01,
+   "volume": 8730,
+   "liquidity": 46052
+  },
+  "CGY@PHI": {
+   "slug": "nhl-cal-phi-2026-12-11",
+   "away": "Калгари",
+   "home": "Филадельфия",
+   "prob_away": 0.385,
+   "prob_home": 0.615,
+   "spread": 0.01,
+   "volume": 11690,
+   "liquidity": 54166
+  },
+  "NYI@CAR": {
+   "slug": "nhl-nyi-car-2026-12-11",
+   "away": "Айлендерс",
+   "home": "Каролина",
+   "prob_away": 0.215,
+   "prob_home": 0.785,
+   "spread": 0.01,
+   "volume": 15949,
+   "liquidity": 56455
+  },
+  "LAK@SJS": {
+   "slug": "nhl-lak-sj-2026-12-11",
+   "away": "Лос-Анджелес",
+   "home": "Сан-Хосе",
+   "prob_away": 0.555,
+   "prob_home": 0.445,
+   "spread": 0.01,
+   "volume": 14514,
+   "liquidity": 62568
+  }
+ },
+ "del_polymarket": {
+  "Кёльн — Аугсбург": {
+   "slug": "dehl-koe-aug-2026-12-11",
+   "prob_home": 0.685,
+   "volume": null
+  },
+  "Крефельд — Лёвен Франкфурт": {
+   "slug": "dehl-kre-loe-2026-12-11",
+   "prob_home": 0.59,
+   "volume": 8
+  },
+  "Швеннинген — Мангейм": {
+   "slug": "dehl-sch-adl-2026-12-11",
+   "prob_home": 0.355,
+   "volume": null
+  },
+  "Вольфсбург — Штраубинг": {
+   "slug": "dehl-gri-str-2026-12-11",
+   "prob_home": 0.46,
+   "volume": null
+  },
+  "Изерлон — Бремерхафен": {
+   "slug": "dehl-ise-bre-2026-12-11",
+   "prob_home": 0.425,
+   "volume": 5
+  },
+  "Мюнхен — Айсберен": {
+   "slug": "dehl-ehc-eis-2026-12-11",
+   "prob_home": 0.525,
+   "volume": 10
+  }
+ },
+ "polymarket_coupon": {}
+}
