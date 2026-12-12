@@ -1,0 +1,945 @@
+{
+ "date": "2026-12-12",
+ "note": "Информационные прогнозы: не в купоне и не в банке. Грейдить на следующий день. Купон 12.12 — Флорида осн. и Вегас осн. (НХЛ). КХЛ — пауза до 15.12; DEL и Элитсерия/OBOS 12.12 не играют.",
+ "mhl": [
+  {
+   "match": "Академия Михайлова — Локо-76",
+   "home": "Академия Михайлова",
+   "away": "Локо-76",
+   "kickoff_msk": "13:00",
+   "pick": "П1 (осн.)",
+   "odds": 2.0,
+   "odds_source": "Фонбет",
+   "source_url": "https://sport.vbr.ru/events/hockey/2026-12-12-mikhaylov-academy-u20-loko-76/",
+   "implied": 0.5,
+   "prob_est": 0.462,
+   "rule": "основное время",
+   "coupon": false,
+   "result": "open",
+   "score": null,
+   "polymarket": null
+  },
+  {
+   "match": "Алмаз — Амурские Тигры",
+   "home": "Алмаз",
+   "away": "Амурские Тигры",
+   "kickoff_msk": "13:00",
+   "pick": "П1 (осн.)",
+   "odds": 2.1,
+   "odds_source": "Фонбет",
+   "source_url": "https://sport.vbr.ru/events/hockey/2026-12-12-almaz-amurskie-tigry/",
+   "implied": 0.476,
+   "prob_est": 0.442,
+   "rule": "основное время",
+   "coupon": false,
+   "result": "open",
+   "score": null,
+   "polymarket": null
+  }
+ ],
+ "mhl_periods": [
+  {
+   "match": "Академия Михайлова — Локо-76",
+   "home": "Академия Михайлова",
+   "away": "Локо-76",
+   "slug": "2026-12-12-mikhaylov-academy-u20-loko-76",
+   "kickoff_msk": "13:00",
+   "periods": [
+    {
+     "period": 1,
+     "pick": "ничья",
+     "confidence": "низкая",
+     "odds": null,
+     "odds_source": null
+    },
+    {
+     "period": 2,
+     "pick": "ничья",
+     "confidence": "низкая",
+     "odds": null,
+     "odds_source": null
+    },
+    {
+     "period": 3,
+     "pick": "ничья",
+     "confidence": "низкая",
+     "odds": null,
+     "odds_source": null
+    }
+   ]
+  },
+  {
+   "match": "Алмаз — Амурские Тигры",
+   "home": "Алмаз",
+   "away": "Амурские Тигры",
+   "slug": "2026-12-12-almaz-amurskie-tigry",
+   "kickoff_msk": "13:00",
+   "periods": [
+    {
+     "period": 1,
+     "pick": "П Алмаз",
+     "confidence": "низкая",
+     "odds": 2.6,
+     "odds_source": "Фонбет"
+    },
+    {
+     "period": 2,
+     "pick": "П Алмаз",
+     "confidence": "низкая",
+     "odds": 2.45,
+     "odds_source": "Фонбет"
+    },
+    {
+     "period": 3,
+     "pick": "П Алмаз",
+     "confidence": "низкая",
+     "odds": 2.45,
+     "odds_source": "Фонбет"
+    }
+   ]
+  },
+  {
+   "match": "МХК Динамо СПб — Красная Армия",
+   "home": "МХК Динамо СПб",
+   "away": "Красная Армия",
+   "slug": "2026-12-12-mxk-dinamo-spb-krasnaia-armiia",
+   "kickoff_msk": "13:00",
+   "periods": [
+    {
+     "period": 1,
+     "pick": "П МХК Динамо СПб",
+     "confidence": "низкая",
+     "odds": 2.6,
+     "odds_source": "Фонбет"
+    },
+    {
+     "period": 2,
+     "pick": "П МХК Динамо СПб",
+     "confidence": "низкая",
+     "odds": 2.45,
+     "odds_source": "Фонбет"
+    },
+    {
+     "period": 3,
+     "pick": "П МХК Динамо СПб",
+     "confidence": "низкая",
+     "odds": 2.45,
+     "odds_source": "Фонбет"
+    }
+   ]
+  },
+  {
+   "match": "МХК Крылья Советов — Сахалинские Акулы",
+   "home": "МХК Крылья Советов",
+   "away": "Сахалинские Акулы",
+   "slug": "2026-12-12-mxk-krylia-sovetov-saxalinskie-akuly",
+   "kickoff_msk": "13:30",
+   "periods": [
+    {
+     "period": 1,
+     "pick": "ничья",
+     "confidence": "низкая",
+     "odds": null,
+     "odds_source": null
+    },
+    {
+     "period": 2,
+     "pick": "ничья",
+     "confidence": "низкая",
+     "odds": null,
+     "odds_source": null
+    },
+    {
+     "period": 3,
+     "pick": "ничья",
+     "confidence": "низкая",
+     "odds": null,
+     "odds_source": null
+    }
+   ]
+  },
+  {
+   "match": "Авто — Кузнецкие Медведи",
+   "home": "Авто",
+   "away": "Кузнецкие Медведи",
+   "slug": "2026-12-12-avto-ekaterinburg-kuzneckie-medvedi",
+   "kickoff_msk": "11:00",
+   "periods": [
+    {
+     "period": 1,
+     "pick": "ничья",
+     "confidence": "низкая",
+     "odds": null,
+     "odds_source": null
+    },
+    {
+     "period": 2,
+     "pick": "ничья",
+     "confidence": "низкая",
+     "odds": null,
+     "odds_source": null
+    },
+    {
+     "period": 3,
+     "pick": "ничья",
+     "confidence": "низкая",
+     "odds": null,
+     "odds_source": null
+    }
+   ]
+  },
+  {
+   "match": "Стальные Лисы — МХК Динамо-Шинник",
+   "home": "Стальные Лисы",
+   "away": "МХК Динамо-Шинник",
+   "slug": "2026-12-12-stalnye-lisy-mxk-dinamo-sinnik",
+   "kickoff_msk": "11:00",
+   "periods": [
+    {
+     "period": 1,
+     "pick": "П Стальные Лисы",
+     "confidence": "средняя",
+     "odds": 2.07,
+     "odds_source": "Фонбет"
+    },
+    {
+     "period": 2,
+     "pick": "П Стальные Лисы",
+     "confidence": "средняя",
+     "odds": 1.98,
+     "odds_source": "Фонбет"
+    },
+    {
+     "period": 3,
+     "pick": "П Стальные Лисы",
+     "confidence": "средняя",
+     "odds": 1.97,
+     "odds_source": "Фонбет"
+    }
+   ]
+  }
+ ],
+ "football_best": [
+  {
+   "league": "Лига 1",
+   "match": "Анже — Страсбург",
+   "home": "Анже",
+   "away": "Страсбург",
+   "date": "2026-12-12",
+   "kickoff_msk": "22:45",
+   "pick": "П2",
+   "odds": 1.93,
+   "odds_source": "Фонбет",
+   "source_url": "https://sport.vbr.ru/events/football/2026-12-12-anze-strasburg/",
+   "reason": "Инфо-пик: П2 — 1.93 (Фонбет). Фаворит линии — гости. Линия Фонбет: 3.80 / 3.75 / 1.93. Оценка — рынок без маржи, ~49% при 51.8% в кэфе. Polymarket: 49.5% (спред 0.01, объём ~$6581) — на 2.3 п.п. ниже кэфа, противоречия нет, но и перевеса нет. Таймы: 1-й тайм: П Страсбург (низкая, 2.35 Фонбет); 2-й тайм: П Страсбург (средняя, 2.25 Фонбет). Не в купоне. (Выберу.Спорт, Polymarket)",
+   "implied": 0.518,
+   "prob_est": 0.494,
+   "confidence_test": "инфо: справочный фаворит",
+   "coupon": false,
+   "rule": "исход матча (90 минут)",
+   "result": "open",
+   "score": null,
+   "halves": [
+    {
+     "half": 1,
+     "pick": "П Страсбург",
+     "confidence": "низкая",
+     "odds": 2.35,
+     "odds_source": "Фонбет"
+    },
+    {
+     "half": 2,
+     "pick": "П Страсбург",
+     "confidence": "средняя",
+     "odds": 2.25,
+     "odds_source": "Фонбет"
+    }
+   ],
+   "polymarket": {
+    "slug": "fl1-ang-str-2026-12-12",
+    "prob": 0.495,
+    "spread": 0.01,
+    "volume": 6581,
+    "liquidity": 75258,
+    "gap_pp": -2.3,
+    "agree": true
+   }
+  },
+  {
+   "league": "Бундеслига",
+   "match": "Кёльн — РБ Лейпциг",
+   "home": "Кёльн",
+   "away": "РБ Лейпциг",
+   "date": "2026-12-12",
+   "kickoff_msk": "17:30",
+   "pick": "П2",
+   "odds": 1.9,
+   "odds_source": "Марафон",
+   "source_url": "https://sport.vbr.ru/events/football/2026-12-12-keln-rb-leipcig/",
+   "reason": "Инфо-пик: П2 — 1.90 (Марафон). Фаворит линии — гости. Линия Фонбет: 3.75 / 4.20 / 1.83. Оценка — рынок без маржи, ~52% при 52.6% в кэфе. Polymarket: 52.5% (спред 0.01, объём ~$796) — на уровне кэфа, противоречия нет. Таймы: 1-й тайм: П РБ Лейпциг (средняя, 2.30 Фонбет); 2-й тайм: П РБ Лейпциг (средняя, 2.10 Фонбет). Не в купоне. (Выберу.Спорт, Polymarket)",
+   "implied": 0.526,
+   "prob_est": 0.52,
+   "confidence_test": "инфо: справочный фаворит",
+   "coupon": false,
+   "rule": "исход матча (90 минут)",
+   "result": "open",
+   "score": null,
+   "halves": [
+    {
+     "half": 1,
+     "pick": "П РБ Лейпциг",
+     "confidence": "средняя",
+     "odds": 2.3,
+     "odds_source": "Фонбет"
+    },
+    {
+     "half": 2,
+     "pick": "П РБ Лейпциг",
+     "confidence": "средняя",
+     "odds": 2.1,
+     "odds_source": "Фонбет"
+    }
+   ],
+   "polymarket": {
+    "slug": "bun-koe-lei-2026-12-12",
+    "prob": 0.525,
+    "spread": 0.01,
+    "volume": 796,
+    "liquidity": 143908,
+    "gap_pp": -0.1,
+    "agree": true
+   }
+  },
+  {
+   "league": "Лига 1",
+   "match": "Брест — Труа",
+   "home": "Брест",
+   "away": "Труа",
+   "date": "2026-12-12",
+   "kickoff_msk": "22:45",
+   "pick": "П1",
+   "odds": 1.8,
+   "odds_source": "Марафон",
+   "source_url": "https://sport.vbr.ru/events/football/2026-12-12-brest-trua/",
+   "reason": "Инфо-пик: П1 — 1.80 (Марафон). Фаворит линии — хозяева. Линия Фонбет: 1.75 / 3.90 / 4.60. Оценка — рынок без маржи, ~55% при 55.6% в кэфе. Polymarket: 55.5% (спред 0.01, объём ~$427) — на уровне кэфа, противоречия нет. Таймы: 1-й тайм: П Брест (средняя, 2.25 Фонбет); 2-й тайм: П Брест (средняя, 2.10 Фонбет). Не в купоне. (Выберу.Спорт, Polymarket)",
+   "implied": 0.556,
+   "prob_est": 0.547,
+   "confidence_test": "инфо: справочный фаворит",
+   "coupon": false,
+   "rule": "исход матча (90 минут)",
+   "result": "open",
+   "score": null,
+   "halves": [
+    {
+     "half": 1,
+     "pick": "П Брест",
+     "confidence": "средняя",
+     "odds": 2.25,
+     "odds_source": "Фонбет"
+    },
+    {
+     "half": 2,
+     "pick": "П Брест",
+     "confidence": "средняя",
+     "odds": 2.1,
+     "odds_source": "Фонбет"
+    }
+   ],
+   "polymarket": {
+    "slug": "fl1-sbr-tro-2026-12-12",
+    "prob": 0.555,
+    "spread": 0.01,
+    "volume": 427,
+    "liquidity": 68173,
+    "gap_pp": -0.1,
+    "agree": true
+   }
+  },
+  {
+   "league": "Кипр",
+   "match": "АПОЭЛ — АЕК Ларнака",
+   "home": "АПОЭЛ",
+   "away": "АЕК Ларнака",
+   "date": "2026-12-12",
+   "kickoff_msk": "20:00",
+   "pick": "П1",
+   "odds": 1.93,
+   "odds_source": "Марафон",
+   "source_url": "https://sport.vbr.ru/events/football/2026-12-12-apoel-nikosiia-aek-larnaka/",
+   "reason": "Инфо-пик: П1 — 1.93 (Марафон). Фаворит линии — хозяева. Линия Фонбет: 1.88 / 3.35 / 3.85. Оценка — рынок без маржи, ~49% при 51.8% в кэфе. Polymarket: рынка на этот матч нет. Таймы: 1-й тайм: н/д; 2-й тайм: н/д. Не в купоне. (Выберу.Спорт)",
+   "implied": 0.518,
+   "prob_est": 0.488,
+   "confidence_test": "инфо: справочный фаворит",
+   "coupon": false,
+   "rule": "исход матча (90 минут)",
+   "result": "open",
+   "score": null,
+   "halves": [
+    {
+     "half": 1,
+     "pick": "н/д",
+     "confidence": "низкая",
+     "odds": null,
+     "odds_source": null
+    },
+    {
+     "half": 2,
+     "pick": "н/д",
+     "confidence": "низкая",
+     "odds": null,
+     "odds_source": null
+    }
+   ],
+   "polymarket": null
+  }
+ ],
+ "norway": [],
+ "norway_note": "12.12 Элитсерия и OBOS не играют (последний тур Элитсерии — 13.12, стыки OBOS — 17 и 21.12).",
+ "khl_periods": [],
+ "nhl_periods": [
+  {
+   "match": "Флорида @ Детройт",
+   "key": "FLA@DET",
+   "slug": "2026-12-13-detroit-florida",
+   "kickoff_msk": "03:00 13.12",
+   "periods": [
+    {
+     "period": 1,
+     "pick": "П Флорида",
+     "confidence": "низкая",
+     "odds": 2.35,
+     "odds_source": "Фонбет"
+    },
+    {
+     "period": 2,
+     "pick": "П Флорида",
+     "confidence": "средняя",
+     "odds": 2.25,
+     "odds_source": "Фонбет"
+    },
+    {
+     "period": 3,
+     "pick": "П Флорида",
+     "confidence": "средняя",
+     "odds": 2.18,
+     "odds_source": "Фонбет"
+    }
+   ]
+  },
+  {
+   "match": "Вегас @ Торонто",
+   "key": "VGK@TOR",
+   "slug": "2026-12-13-toronto-vegas",
+   "kickoff_msk": "03:00 13.12",
+   "periods": [
+    {
+     "period": 1,
+     "pick": "ничья",
+     "confidence": "низкая",
+     "odds": null,
+     "odds_source": null
+    },
+    {
+     "period": 2,
+     "pick": "ничья",
+     "confidence": "низкая",
+     "odds": null,
+     "odds_source": null
+    },
+    {
+     "period": 3,
+     "pick": "ничья",
+     "confidence": "низкая",
+     "odds": null,
+     "odds_source": null
+    }
+   ]
+  },
+  {
+   "match": "Нью-Джерси @ Бостон",
+   "key": "NJD@BOS",
+   "slug": "2026-12-12-boston-niu-dzersi",
+   "kickoff_msk": "21:00 12.12",
+   "periods": [
+    {
+     "period": 1,
+     "pick": "ничья",
+     "confidence": "низкая",
+     "odds": null,
+     "odds_source": null
+    },
+    {
+     "period": 2,
+     "pick": "ничья",
+     "confidence": "низкая",
+     "odds": null,
+     "odds_source": null
+    },
+    {
+     "period": 3,
+     "pick": "ничья",
+     "confidence": "низкая",
+     "odds": null,
+     "odds_source": null
+    }
+   ]
+  },
+  {
+   "match": "Монреаль @ Коламбус",
+   "key": "MTL@CBJ",
+   "slug": "2026-12-12-kolambus-monreal",
+   "kickoff_msk": "21:00 12.12",
+   "periods": [
+    {
+     "period": 1,
+     "pick": "П Монреаль",
+     "confidence": "низкая",
+     "odds": 2.65,
+     "odds_source": "Фонбет"
+    },
+    {
+     "period": 2,
+     "pick": "П Монреаль",
+     "confidence": "низкая",
+     "odds": 2.55,
+     "odds_source": "Фонбет"
+    },
+    {
+     "period": 3,
+     "pick": "П Монреаль",
+     "confidence": "низкая",
+     "odds": 2.45,
+     "odds_source": "Фонбет"
+    }
+   ]
+  },
+  {
+   "match": "Питтсбург @ Тампа-Бэй",
+   "key": "PIT@TBL",
+   "slug": "2026-12-12-tampa-bei-pittsburg",
+   "kickoff_msk": "23:30 12.12",
+   "periods": [
+    {
+     "period": 1,
+     "pick": "ничья",
+     "confidence": "низкая",
+     "odds": null,
+     "odds_source": null
+    },
+    {
+     "period": 2,
+     "pick": "ничья",
+     "confidence": "низкая",
+     "odds": null,
+     "odds_source": null
+    },
+    {
+     "period": 3,
+     "pick": "ничья",
+     "confidence": "низкая",
+     "odds": null,
+     "odds_source": null
+    }
+   ]
+  },
+  {
+   "match": "Виннипег @ Миннесота",
+   "key": "WPG@MIN",
+   "slug": "2026-12-12-minnesota-vinnipeg",
+   "kickoff_msk": "23:30 12.12",
+   "periods": [
+    {
+     "period": 1,
+     "pick": "П Миннесота",
+     "confidence": "средняя",
+     "odds": 2.25,
+     "odds_source": "Фонбет"
+    },
+    {
+     "period": 2,
+     "pick": "П Миннесота",
+     "confidence": "средняя",
+     "odds": 2.13,
+     "odds_source": "Фонбет"
+    },
+    {
+     "period": 3,
+     "pick": "П Миннесота",
+     "confidence": "средняя",
+     "odds": 2.05,
+     "odds_source": "Фонбет"
+    }
+   ]
+  },
+  {
+   "match": "Анахайм @ Баффало",
+   "key": "ANA@BUF",
+   "slug": "2026-12-13-baffalo-anaxaim",
+   "kickoff_msk": "03:00 13.12",
+   "periods": [
+    {
+     "period": 1,
+     "pick": "П Баффало",
+     "confidence": "низкая",
+     "odds": 2.5,
+     "odds_source": "Фонбет"
+    },
+    {
+     "period": 2,
+     "pick": "П Баффало",
+     "confidence": "низкая",
+     "odds": 2.4,
+     "odds_source": "Фонбет"
+    },
+    {
+     "period": 3,
+     "pick": "П Баффало",
+     "confidence": "низкая",
+     "odds": 2.35,
+     "odds_source": "Фонбет"
+    }
+   ]
+  },
+  {
+   "match": "Эдмонтон @ Оттава",
+   "key": "EDM@OTT",
+   "slug": "2026-12-13-ottava-edmonton",
+   "kickoff_msk": "03:00 13.12",
+   "periods": [
+    {
+     "period": 1,
+     "pick": "П Оттава",
+     "confidence": "низкая",
+     "odds": 2.6,
+     "odds_source": "Фонбет"
+    },
+    {
+     "period": 2,
+     "pick": "П Оттава",
+     "confidence": "низкая",
+     "odds": 2.5,
+     "odds_source": "Фонбет"
+    },
+    {
+     "period": 3,
+     "pick": "П Оттава",
+     "confidence": "низкая",
+     "odds": 2.4,
+     "odds_source": "Фонбет"
+    }
+   ]
+  },
+  {
+   "match": "Юта @ Чикаго",
+   "key": "UTA@CHI",
+   "slug": "2026-12-13-cikago-iuta-mamont",
+   "kickoff_msk": "03:00 13.12",
+   "periods": [
+    {
+     "period": 1,
+     "pick": "ничья",
+     "confidence": "низкая",
+     "odds": null,
+     "odds_source": null
+    },
+    {
+     "period": 2,
+     "pick": "ничья",
+     "confidence": "низкая",
+     "odds": null,
+     "odds_source": null
+    },
+    {
+     "period": 3,
+     "pick": "ничья",
+     "confidence": "низкая",
+     "odds": null,
+     "odds_source": null
+    }
+   ]
+  },
+  {
+   "match": "Сент-Луис @ Даллас",
+   "key": "STL@DAL",
+   "slug": "2026-12-13-dallas-sent-luis",
+   "kickoff_msk": "04:00 13.12",
+   "periods": [
+    {
+     "period": 1,
+     "pick": "П Даллас",
+     "confidence": "низкая",
+     "odds": 2.35,
+     "odds_source": "Фонбет"
+    },
+    {
+     "period": 2,
+     "pick": "П Даллас",
+     "confidence": "средняя",
+     "odds": 2.25,
+     "odds_source": "Фонбет"
+    },
+    {
+     "period": 3,
+     "pick": "П Даллас",
+     "confidence": "средняя",
+     "odds": 2.18,
+     "odds_source": "Фонбет"
+    }
+   ]
+  },
+  {
+   "match": "Вашингтон @ Колорадо",
+   "key": "WSH@COL",
+   "slug": "2026-12-13-kolorado-vasington",
+   "kickoff_msk": "05:00 13.12",
+   "periods": [
+    {
+     "period": 1,
+     "pick": "ничья",
+     "confidence": "низкая",
+     "odds": null,
+     "odds_source": null
+    },
+    {
+     "period": 2,
+     "pick": "ничья",
+     "confidence": "низкая",
+     "odds": null,
+     "odds_source": null
+    },
+    {
+     "period": 3,
+     "pick": "ничья",
+     "confidence": "низкая",
+     "odds": null,
+     "odds_source": null
+    }
+   ]
+  },
+  {
+   "match": "Ванкувер @ Лос-Анджелес",
+   "key": "VAN@LAK",
+   "slug": "2026-12-13-los-andzeles-vankuver",
+   "kickoff_msk": "06:00 13.12",
+   "periods": [
+    {
+     "period": 1,
+     "pick": "ничья",
+     "confidence": "низкая",
+     "odds": null,
+     "odds_source": null
+    },
+    {
+     "period": 2,
+     "pick": "ничья",
+     "confidence": "низкая",
+     "odds": null,
+     "odds_source": null
+    },
+    {
+     "period": 3,
+     "pick": "ничья",
+     "confidence": "низкая",
+     "odds": null,
+     "odds_source": null
+    }
+   ]
+  },
+  {
+   "match": "Нэшвилл @ Сиэтл",
+   "key": "NSH@SEA",
+   "slug": "2026-12-13-sietl-nesvill",
+   "kickoff_msk": "06:00 13.12",
+   "periods": [
+    {
+     "period": 1,
+     "pick": "ничья",
+     "confidence": "низкая",
+     "odds": null,
+     "odds_source": null
+    },
+    {
+     "period": 2,
+     "pick": "ничья",
+     "confidence": "низкая",
+     "odds": null,
+     "odds_source": null
+    },
+    {
+     "period": 3,
+     "pick": "ничья",
+     "confidence": "низкая",
+     "odds": null,
+     "odds_source": null
+    }
+   ]
+  }
+ ],
+ "del_periods": [],
+ "khl_index": {
+  "source": "maxkhl.ru — /games: ошибка сертификата, без проверки 404, http — пустой ответ; матчей КХЛ 12.12 нет (пауза до 15.12)",
+  "matches": []
+ },
+ "khl_polymarket": {},
+ "nhl_polymarket": {
+  "FLA@DET": {
+   "slug": "nhl-fla-det-2026-12-12",
+   "away": "Флорида",
+   "home": "Детройт",
+   "prob_away": 0.645,
+   "prob_home": 0.355,
+   "spread": 0.01,
+   "volume": 2530,
+   "liquidity": 18225
+  },
+  "VGK@TOR": {
+   "slug": "nhl-las-tor-2026-12-12",
+   "away": "Вегас",
+   "home": "Торонто",
+   "prob_away": 0.585,
+   "prob_home": 0.415,
+   "spread": 0.01,
+   "volume": 780,
+   "liquidity": 60983
+  },
+  "NJD@BOS": {
+   "slug": "nhl-nj-bos-2026-12-12",
+   "away": "Нью-Джерси",
+   "home": "Бостон",
+   "prob_away": 0.585,
+   "prob_home": 0.415,
+   "spread": 0.01,
+   "volume": 11671,
+   "liquidity": 71090
+  },
+  "MTL@CBJ": {
+   "slug": "nhl-mon-cbj-2026-12-12",
+   "away": "Монреаль",
+   "home": "Коламбус",
+   "prob_away": 0.535,
+   "prob_home": 0.465,
+   "spread": 0.01,
+   "volume": 220,
+   "liquidity": 61258
+  },
+  "PIT@TBL": {
+   "slug": "nhl-pit-tb-2026-12-12",
+   "away": "Питтсбург",
+   "home": "Тампа-Бэй",
+   "prob_away": 0.405,
+   "prob_home": 0.595,
+   "spread": 0.01,
+   "volume": 1020,
+   "liquidity": 60582
+  },
+  "WPG@MIN": {
+   "slug": "nhl-wpg-min-2026-12-12",
+   "away": "Виннипег",
+   "home": "Миннесота",
+   "prob_away": 0.355,
+   "prob_home": 0.645,
+   "spread": 0.01,
+   "volume": 653,
+   "liquidity": 72386
+  },
+  "ANA@BUF": {
+   "slug": "nhl-ana-buf-2026-12-12",
+   "away": "Анахайм",
+   "home": "Баффало",
+   "prob_away": 0.455,
+   "prob_home": 0.545,
+   "spread": 0.01,
+   "volume": 24,
+   "liquidity": 64175
+  },
+  "EDM@OTT": {
+   "slug": "nhl-edm-ott-2026-12-12",
+   "away": "Эдмонтон",
+   "home": "Оттава",
+   "prob_away": 0.445,
+   "prob_home": 0.555,
+   "spread": 0.01,
+   "volume": 1439,
+   "liquidity": 60044
+  },
+  "UTA@CHI": {
+   "slug": "nhl-utah-chi-2026-12-12",
+   "away": "Юта",
+   "home": "Чикаго",
+   "prob_away": 0.655,
+   "prob_home": 0.345,
+   "spread": 0.01,
+   "volume": 385,
+   "liquidity": 63963
+  },
+  "STL@DAL": {
+   "slug": "nhl-stl-dal-2026-12-12",
+   "away": "Сент-Луис",
+   "home": "Даллас",
+   "prob_away": 0.375,
+   "prob_home": 0.625,
+   "spread": 0.01,
+   "volume": 1497,
+   "liquidity": 58774
+  },
+  "WSH@COL": {
+   "slug": "nhl-wsh-col-2026-12-12",
+   "away": "Вашингтон",
+   "home": "Колорадо",
+   "prob_away": 0.405,
+   "prob_home": 0.595,
+   "spread": 0.01,
+   "volume": 3658,
+   "liquidity": 57086
+  },
+  "VAN@LAK": {
+   "slug": "nhl-van-lak-2026-12-12",
+   "away": "Ванкувер",
+   "home": "Лос-Анджелес",
+   "prob_away": 0.315,
+   "prob_home": 0.685,
+   "spread": 0.01,
+   "volume": 246,
+   "liquidity": 25695
+  },
+  "NSH@SEA": {
+   "slug": "nhl-nsh-sea-2026-12-12",
+   "away": "Нэшвилл",
+   "home": "Сиэтл",
+   "prob_away": 0.585,
+   "prob_home": 0.415,
+   "spread": 0.01,
+   "volume": 11530,
+   "liquidity": 59141
+  }
+ },
+ "del_polymarket": {},
+ "polymarket_coupon": {
+  "S1": {
+   "match": "Флорида @ Детройт",
+   "pick": "Флорида в основное время",
+   "slug": "nhl-fla-det-2026-12-12",
+   "pm_moneyline": 0.645,
+   "pm_60min_est": 0.532,
+   "implied": 0.508,
+   "spread": 0.01,
+   "volume": 2530,
+   "liquidity": 18225,
+   "check": "pass: вероятность в кэфе ниже Polymarket с ОТ",
+   "agree": true
+  },
+  "S2": {
+   "match": "Вегас @ Торонто",
+   "pick": "Вегас в основное время",
+   "slug": "nhl-las-tor-2026-12-12",
+   "pm_moneyline": 0.585,
+   "pm_60min_est": 0.467,
+   "implied": 0.469,
+   "spread": 0.01,
+   "volume": 780,
+   "liquidity": 60983,
+   "check": "pass: вероятность в кэфе ниже Polymarket с ОТ",
+   "agree": true
+  }
+ }
+}

@@ -744,7 +744,12 @@
   "Легия": "logos/fb/legia.png",
   "Легия Варшава": "logos/fb/legia.png",
   "Погонь": "logos/fb/pogon.png",
-  "Погонь Щецин": "logos/fb/pogon.png"
+  "Погонь Щецин": "logos/fb/pogon.png",
+  "Страсбург": "logos/fb/strasbourg.png",
+  "Труа": "logos/fb/troyes.png",
+  "АПОЭЛ": "logos/fb/apoel.png",
+  "АПОЭЛ Никосия": "logos/fb/apoel.png",
+  "АЕК Ларнака": "logos/fb/aek_larnaca.png"
  },
  "files": {
   "logos/khl/lokomotiv.png": {
@@ -2209,6 +2214,26 @@
    "league": "fb",
    "name": "Панатинаикос",
    "source": "en.wikipedia.org Special:FilePath/Panathinaikos F.C. logo.svg"
+  },
+  "logos/fb/strasbourg.png": {
+   "league": "fb",
+   "name": "Страсбург",
+   "source": "en.wikipedia.org Special:FilePath/Racing Club de Strasbourg logo.svg"
+  },
+  "logos/fb/troyes.png": {
+   "league": "fb",
+   "name": "Труа",
+   "source": "en.wikipedia.org Special:FilePath/ESTAC Troyes Logo.svg"
+  },
+  "logos/fb/apoel.png": {
+   "league": "fb",
+   "name": "АПОЭЛ",
+   "source": "en.wikipedia.org Special:FilePath/APOEL (logo with stars).svg"
+  },
+  "logos/fb/aek_larnaca.png": {
+   "league": "fb",
+   "name": "АЕК Ларнака",
+   "source": "en.wikipedia.org Special:FilePath/AEK Larnaca logo.svg"
   }
  }
 }

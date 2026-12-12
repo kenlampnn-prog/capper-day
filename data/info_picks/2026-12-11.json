@@ -11,8 +11,8 @@
    "odds": 1.8,
    "odds_source": "Фонбет",
    "source_url": "https://sport.vbr.ru/events/hockey/2026-12-11-krasnaia-masina-atlant-ska-akademiya/",
-   "result": "open",
-   "score": null,
+   "result": "win",
+   "score": "4:3 (3:1, 0:1, 1:1)",
    "polymarket": null
   }
  ],
@@ -27,23 +27,27 @@
      "pick": "П Локо",
      "confidence": "средняя",
      "odds": 1.57,
-     "odds_source": "Фонбет"
+     "odds_source": "Фонбет",
+     "result": "win"
     },
     {
      "period": 2,
      "pick": "П Локо",
      "confidence": "средняя",
      "odds": 1.48,
-     "odds_source": "Фонбет"
+     "odds_source": "Фонбет",
+     "result": "win"
     },
     {
      "period": 3,
      "pick": "П Локо",
      "confidence": "средняя",
      "odds": 1.47,
-     "odds_source": "Фонбет"
+     "odds_source": "Фонбет",
+     "result": "win"
     }
-   ]
+   ],
+   "score": "7:0 (4:0, 1:0, 2:0)"
   },
   {
    "match": "Красная Машина Атлант — СКА-Академия",
@@ -55,23 +59,27 @@
      "pick": "ничья",
      "confidence": "низкая",
      "odds": null,
-     "odds_source": null
+     "odds_source": null,
+     "result": "loss"
     },
     {
      "period": 2,
      "pick": "ничья",
      "confidence": "низкая",
      "odds": null,
-     "odds_source": null
+     "odds_source": null,
+     "result": "loss"
     },
     {
      "period": 3,
      "pick": "ничья",
      "confidence": "низкая",
      "odds": null,
-     "odds_source": null
+     "odds_source": null,
+     "result": "win"
     }
-   ]
+   ],
+   "score": "4:3 (3:1, 0:1, 1:1)"
   }
  ],
  "football_best": [
@@ -91,22 +99,24 @@
    "prob_est": 0.495,
    "confidence_test": "инфо: справочный фаворит",
    "coupon": false,
-   "result": "open",
-   "score": null,
+   "result": "loss",
+   "score": "0:0 (1-й тайм 0:0)",
    "halves": [
     {
      "half": 1,
      "pick": "ничья",
      "confidence": "средняя",
      "odds": 2.25,
-     "odds_source": "Фонбет"
+     "odds_source": "Фонбет",
+     "result": "win"
     },
     {
      "half": 2,
      "pick": "П Севилья",
      "confidence": "средняя",
      "odds": 2.3,
-     "odds_source": "Фонбет"
+     "odds_source": "Фонбет",
+     "result": "loss"
     }
    ],
    "polymarket": {
@@ -133,22 +143,24 @@
    "prob_est": 0.514,
    "confidence_test": "инфо: справочный фаворит",
    "coupon": false,
-   "result": "open",
-   "score": null,
+   "result": "loss",
+   "score": "1:1 (1-й тайм 0:0)",
    "halves": [
     {
      "half": 1,
      "pick": "ничья",
      "confidence": "средняя",
      "odds": 2.3,
-     "odds_source": "Фонбет"
+     "odds_source": "Фонбет",
+     "result": "win"
     },
     {
      "half": 2,
      "pick": "П Тулуза",
      "confidence": "средняя",
      "odds": 2.15,
-     "odds_source": "Фонбет"
+     "odds_source": "Фонбет",
+     "result": "loss"
     }
    ],
    "polymarket": {
@@ -175,22 +187,24 @@
    "prob_est": 0.518,
    "confidence_test": "инфо: справочный фаворит",
    "coupon": false,
-   "result": "open",
-   "score": null,
+   "result": "loss",
+   "score": "1:1 (1-й тайм 0:0)",
    "halves": [
     {
      "half": 1,
      "pick": "П Магдебург",
      "confidence": "средняя",
      "odds": 2.25,
-     "odds_source": "Фонбет"
+     "odds_source": "Фонбет",
+     "result": "loss"
     },
     {
      "half": 2,
      "pick": "П Магдебург",
      "confidence": "средняя",
      "odds": 2.1,
-     "odds_source": "Фонбет"
+     "odds_source": "Фонбет",
+     "result": "loss"
     }
    ],
    "polymarket": {
@@ -217,22 +231,24 @@
    "prob_est": 0.515,
    "confidence_test": "инфо: справочный фаворит",
    "coupon": false,
-   "result": "open",
-   "score": null,
+   "result": "loss",
+   "score": "1:1 (1-й тайм 0:1)",
    "halves": [
     {
      "half": 1,
      "pick": "ничья",
      "confidence": "средняя",
      "odds": 2.2,
-     "odds_source": "Фонбет"
+     "odds_source": "Фонбет",
+     "result": "loss"
     },
     {
      "half": 2,
      "pick": "П Легия",
      "confidence": "средняя",
      "odds": 2.15,
-     "odds_source": "Фонбет"
+     "odds_source": "Фонбет",
+     "result": "win"
     }
    ],
    "polymarket": {
@@ -258,23 +274,27 @@
      "pick": "П Детройт",
      "confidence": "низкая",
      "odds": 2.75,
-     "odds_source": "Фонбет"
+     "odds_source": "Фонбет",
+     "result": "loss"
     },
     {
      "period": 2,
      "pick": "П Детройт",
      "confidence": "низкая",
      "odds": 2.65,
-     "odds_source": "Фонбет"
+     "odds_source": "Фонбет",
+     "result": "win"
     },
     {
      "period": 3,
      "pick": "П Детройт",
      "confidence": "низкая",
      "odds": 2.55,
-     "odds_source": "Фонбет"
+     "odds_source": "Фонбет",
+     "result": "win"
     }
-   ]
+   ],
+   "score": "Рейнджерс 5:4 Детройт ОТ"
   },
   {
    "match": "Калгари @ Филадельфия",
@@ -286,23 +306,27 @@
      "pick": "П Филадельфия",
      "confidence": "низкая",
      "odds": 2.35,
-     "odds_source": "Фонбет"
+     "odds_source": "Фонбет",
+     "result": "win"
     },
     {
      "period": 2,
      "pick": "П Филадельфия",
      "confidence": "средняя",
      "odds": 2.2,
-     "odds_source": "Фонбет"
+     "odds_source": "Фонбет",
+     "result": "win"
     },
     {
      "period": 3,
      "pick": "П Филадельфия",
      "confidence": "средняя",
      "odds": 2.15,
-     "odds_source": "Фонбет"
+     "odds_source": "Фонбет",
+     "result": "win"
     }
-   ]
+   ],
+   "score": "Калгари 0:4 Филадельфия"
   },
   {
    "match": "Айлендерс @ Каролина",
@@ -314,23 +338,27 @@
      "pick": "П Каролина",
      "confidence": "средняя",
      "odds": 1.75,
-     "odds_source": "Фонбет"
+     "odds_source": "Фонбет",
+     "result": "loss"
     },
     {
      "period": 2,
      "pick": "П Каролина",
      "confidence": "средняя",
      "odds": 1.65,
-     "odds_source": "Фонбет"
+     "odds_source": "Фонбет",
+     "result": "loss"
     },
     {
      "period": 3,
      "pick": "П Каролина",
      "confidence": "средняя",
      "odds": 1.6,
-     "odds_source": "Фонбет"
+     "odds_source": "Фонбет",
+     "result": "win"
     }
-   ]
+   ],
+   "score": "Айлендерс 2:3 Каролина ОТ"
   },
   {
    "match": "Лос-Анджелес @ Сан-Хосе",
@@ -358,7 +386,8 @@
      "odds": null,
      "odds_source": null
     }
-   ]
+   ],
+   "score": "не завершён к утру (2:3, live)"
   }
  ],
  "del_periods": [
@@ -372,23 +401,27 @@
      "pick": "ничья",
      "confidence": "низкая",
      "odds": null,
-     "odds_source": null
+     "odds_source": null,
+     "result": "loss"
     },
     {
      "period": 2,
      "pick": "ничья",
      "confidence": "низкая",
      "odds": null,
-     "odds_source": null
+     "odds_source": null,
+     "result": "loss"
     },
     {
      "period": 3,
      "pick": "ничья",
      "confidence": "низкая",
      "odds": null,
-     "odds_source": null
+     "odds_source": null,
+     "result": "win"
     }
-   ]
+   ],
+   "score": "8:3 (3:0, 3:1, 2:2)"
   },
   {
    "match": "Крефельд — Лёвен Франкфурт",
@@ -400,23 +433,27 @@
      "pick": "ничья",
      "confidence": "низкая",
      "odds": null,
-     "odds_source": null
+     "odds_source": null,
+     "result": "loss"
     },
     {
      "period": 2,
      "pick": "ничья",
      "confidence": "низкая",
      "odds": null,
-     "odds_source": null
+     "odds_source": null,
+     "result": "loss"
     },
     {
      "period": 3,
      "pick": "ничья",
      "confidence": "низкая",
      "odds": null,
-     "odds_source": null
+     "odds_source": null,
+     "result": "loss"
     }
-   ]
+   ],
+   "score": "3:2 ОТ (0:1, 0:1, 2:0)"
   },
   {
    "match": "Швеннинген — Мангейм",
@@ -428,23 +465,27 @@
      "pick": "ничья",
      "confidence": "низкая",
      "odds": null,
-     "odds_source": null
+     "odds_source": null,
+     "result": "loss"
     },
     {
      "period": 2,
      "pick": "ничья",
      "confidence": "низкая",
      "odds": null,
-     "odds_source": null
+     "odds_source": null,
+     "result": "loss"
     },
     {
      "period": 3,
      "pick": "ничья",
      "confidence": "низкая",
      "odds": null,
-     "odds_source": null
+     "odds_source": null,
+     "result": "loss"
     }
-   ]
+   ],
+   "score": "3:5 (1:0, 0:2, 2:3)"
   },
   {
    "match": "Вольфсбург — Штраубинг",
@@ -456,23 +497,27 @@
      "pick": "ничья",
      "confidence": "низкая",
      "odds": null,
-     "odds_source": null
+     "odds_source": null,
+     "result": "win"
     },
     {
      "period": 2,
      "pick": "ничья",
      "confidence": "низкая",
      "odds": null,
-     "odds_source": null
+     "odds_source": null,
+     "result": "loss"
     },
     {
      "period": 3,
      "pick": "ничья",
      "confidence": "низкая",
      "odds": null,
-     "odds_source": null
+     "odds_source": null,
+     "result": "win"
     }
-   ]
+   ],
+   "score": "0:1 (0:0, 0:1, 0:0)"
   },
   {
    "match": "Изерлон — Бремерхафен",
@@ -484,23 +529,27 @@
      "pick": "ничья",
      "confidence": "низкая",
      "odds": null,
-     "odds_source": null
+     "odds_source": null,
+     "result": "win"
     },
     {
      "period": 2,
      "pick": "ничья",
      "confidence": "низкая",
      "odds": null,
-     "odds_source": null
+     "odds_source": null,
+     "result": "loss"
     },
     {
      "period": 3,
      "pick": "ничья",
      "confidence": "низкая",
      "odds": null,
-     "odds_source": null
+     "odds_source": null,
+     "result": "loss"
     }
-   ]
+   ],
+   "score": "4:3 ОТ/Б (1:1, 1:2, 1:0)"
   },
   {
    "match": "Мюнхен — Айсберен",
@@ -512,23 +561,27 @@
      "pick": "ничья",
      "confidence": "низкая",
      "odds": null,
-     "odds_source": null
+     "odds_source": null,
+     "result": "loss"
     },
     {
      "period": 2,
      "pick": "ничья",
      "confidence": "низкая",
      "odds": null,
-     "odds_source": null
+     "odds_source": null,
+     "result": "win"
     },
     {
      "period": 3,
      "pick": "ничья",
      "confidence": "низкая",
      "odds": null,
-     "odds_source": null
+     "odds_source": null,
+     "result": "loss"
     }
-   ]
+   ],
+   "score": "5:2 (1:0, 2:2, 2:0)"
   }
  ],
  "khl_index": {
@@ -610,5 +663,117 @@
    "volume": 10
   }
  },
- "polymarket_coupon": {}
+ "polymarket_coupon": {},
+ "graded": {
+  "nhl_periods": [
+   6,
+   9
+  ],
+  "del_periods": [
+   5,
+   18
+  ],
+  "mhl_periods": [
+   4,
+   6
+  ],
+  "football_halves": [
+   3,
+   8
+  ],
+  "mhl": "1/1",
+  "football_best": "0/4",
+  "norway": "0/0 (матчей не было)",
+  "nhl_rows": [
+   [
+    "Рейнджерс @ Детройт",
+    "0:3, 3:1, 1:0",
+    2
+   ],
+   [
+    "Калгари @ Филадельфия",
+    "2:0, 1:0, 1:0",
+    3
+   ],
+   [
+    "Айлендерс @ Каролина",
+    "1:1, 0:1, 1:0",
+    1
+   ],
+   [
+    "Лос-Анджелес @ Сан-Хосе",
+    null,
+    null
+   ]
+  ],
+  "del_rows": [
+   [
+    "Кёльн — Аугсбург",
+    "3:0, 3:1, 2:2",
+    1
+   ],
+   [
+    "Крефельд — Лёвен Франкфурт",
+    "0:1, 0:1, 2:0",
+    0
+   ],
+   [
+    "Швеннинген — Мангейм",
+    "1:0, 0:2, 2:3",
+    0
+   ],
+   [
+    "Вольфсбург — Штраубинг",
+    "0:0, 0:1, 0:0",
+    2
+   ],
+   [
+    "Изерлон — Бремерхафен",
+    "1:1, 1:2, 1:0",
+    1
+   ],
+   [
+    "Мюнхен — Айсберен",
+    "1:0, 2:2, 2:0",
+    1
+   ]
+  ],
+  "mhl_rows": [
+   [
+    "Локо — Тайфун",
+    "4:0, 1:0, 2:0",
+    3
+   ],
+   [
+    "Красная Машина Атлант — СКА-Академия",
+    "3:1, 0:1, 1:1",
+    1
+   ]
+  ],
+  "half_rows": [
+   [
+    "Эльче — Севилья",
+    "0:0, 0:0",
+    1
+   ],
+   [
+    "Осер — Тулуза",
+    "0:0, 1:1",
+    1
+   ],
+   [
+    "Магдебург — Нюрнберг",
+    "0:0, 1:1",
+    0
+   ],
+   [
+    "Легия — Погонь",
+    "0:1, 1:0",
+    1
+   ]
+  ],
+  "khl_index": "н/д — матчей КХЛ не было (пауза до 15.12), сайт недоступен",
+  "nhl_note": "Лос-Анджелес @ Сан-Хосе к утру 12.12 не завершён по NHL API — не считаем",
+  "sources": "NHL API; Выберу.Спорт live API (DEL, МХЛ Локо — Тайфун); junior.ska.ru, text.mhl.khl.ru (МХЛ); ESPN API (Ла Лига, Лига 1, 2-я Бундеслига), legia.com / ekstraklasa.org (Легия — Погонь)"
+ }
 }
